@@ -4,7 +4,8 @@ If there is something that you want your character to be able to do, this probab
 
 ## Testing Wanted!
 If you would like to help test and help improve the project then please join the **[Discord](https://discord.gg/ZeYhYQkeFn)** here!  
-There is a ton of things to be tested, and currently very open. Some features may change later or be in-accessible. If you would like to try these potentially now would be the time.
+There is a ton of things to be tested, and currently very open. Some features may change later or be in-accessible.  
+If you would like to test these features now would be the time.
 
 ## What is a BP?
 The term BP, was something Kanobrown (Lakshmi) referred to his friends by. I named the add-on after him.  

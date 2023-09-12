@@ -19,7 +19,11 @@ The term BP, was something Kanobrown (Lakshmi) referred to his friends by. I nam
 * Planned features will include things like automated farming, leveling, and much much more.
 
 ## Buddypal Client
+
+Song Generator.
 ![Buddypal (Client)](https://cdn.discordapp.com/attachments/1038878061766135880/1151159269484417105/bp_00029.gif)  
+
+Advanced Packet Viewer.  
 ![Buddypal (Client)](https://cdn.discordapp.com/attachments/1038878061766135880/1151159460874694726/bp4client_0010.gif.gif)  
 
 # WARNING.

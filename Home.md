@@ -1,9 +1,10 @@
 # < BUDDYPAL > <img align="center" width="40" height="40" src="https://cdn.discordapp.com/attachments/1038878061766135880/1038878120301842492/logo_clean.png">[Discord Server](https://discord.gg/ZeYhYQkeFn)
 This add-on is a one-in-all tool for players taking advantage of multiple accounts.  
-This is the 4th major release and final version of this add-on.
+If there is something that you want your character to be able to do, this probably has it!
 
 ## Testing Wanted!
-The first early version is underway and will be uploaded soon. If you would like to help test and help improve the project then please join the **[Discord](https://discord.gg/ZeYhYQkeFn)** here!
+If you would like to help test and help improve the project then please join the **[Discord](https://discord.gg/ZeYhYQkeFn)** here!  
+There is a ton of things to be tested, and currently very open. Some features may change later or be in-accessible. If you would like to try these potentially now would be the time.
 
 ## What is a BP?
 The term BP, was something Kanobrown (Lakshmi) referred to his friends by. I named the add-on after him.  
@@ -13,12 +14,13 @@ The term BP, was something Kanobrown (Lakshmi) referred to his friends by. I nam
 
 ## New Features!
 * Rewritten from the ground up.
-* Commands are now easier to use.
-* New Client to make adjusting accounts even easier.
-* And more!
+* No more commands! Everything is controlled through a client, though commands will still be available.
+* Add-on now has an entire UI overhaul. 
+* Planned features will include things like automated farming, leveling, and much much more.
 
 ## Buddypal Client
-![Buddypal (Client)](https://media.discordapp.net/attachments/1038878061766135880/1063627693771460648/image.png)  
+![Buddypal (Client)](https://cdn.discordapp.com/attachments/1038878061766135880/1151159269484417105/bp_00029.gif)  
+![Buddypal (Client)](https://cdn.discordapp.com/attachments/1038878061766135880/1151159460874694726/bp4client_0010.gif.gif)  
 
 # WARNING.
 This add-on is in no way complete, and is currently in development stages. If you attempt to use the development build, there may be issues, un-intended exploits, or even un-intended POS warping.

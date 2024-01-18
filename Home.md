@@ -21,11 +21,8 @@ The term BP, was something Kanobrown (Lakshmi) referred to his friends by. I nam
 
 ## Buddypal Client
 
-Song Generator.
-![Buddypal (Client)](https://cdn.discordapp.com/attachments/1038878061766135880/1151159269484417105/bp_00029.gif)  
-
-Advanced Packet Viewer.  
-![Buddypal (Client)](https://cdn.discordapp.com/attachments/1038878061766135880/1151159460874694726/bp4client_0010.gif.gif)  
+New UI Updates!
+![Buddypal (Client)](https://cdn.discordapp.com/attachments/1192968631420731513/1197360039095181462/bp_0044.gif?ex=65bafb6f&is=65a8866f&hm=c9129e19c8186c514734e4a46ab9d525e9590bc9d6e4767e6377616b2ec0bcf7&)   
 
 # WARNING.
 This add-on is in no way complete, and is currently in development stages. If you attempt to use the development build, there may be issues, un-intended exploits, or even un-intended POS warping.

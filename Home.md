@@ -3,9 +3,7 @@ This add-on is a one-in-all tool for players taking advantage of multiple accoun
 If there is something that you want your character to be able to do, this probably has it!
 
 ## Testing Wanted!
-If you would like to help test and help improve the project then please join the **[Discord](https://discord.gg/ZeYhYQkeFn)** here!  
-There is a ton of things to be tested, and currently very open. Some features may change later or be in-accessible.  
-If you would like to test these features now would be the time.
+Everything is currently under a development phase to introduce new features and only accessible to testers. If you would like to help test and help improve the project then please join the **[Discord](https://discord.gg/ZeYhYQkeFn)** here! In the future these features may be behind a subscription for access.  
 
 ## What is a BP?
 The term BP, was something Kanobrown (Lakshmi) referred to his friends by. I named the add-on after him.  

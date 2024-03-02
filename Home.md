@@ -1,26 +1,14 @@
-# < BUDDYPAL > <img align="center" width="40" height="40" src="https://cdn.discordapp.com/attachments/1038878061766135880/1038878120301842492/logo_clean.png">[Discord Server](https://discord.gg/ZeYhYQkeFn)
-This add-on is a one-in-all tool for players taking advantage of multiple accounts.  
-If there is something that you want your character to be able to do, this probably has it!
-
-## Testing Wanted!
-Everything is currently under a development phase to introduce new features and only accessible to testers. If you would like to help test and help improve the project then please join the **[Discord](https://discord.gg/ZeYhYQkeFn)** here! In the future these features may be behind a subscription for access.  
+# < BUDDYPAL > <img align="center" width="40" height="40" src="https://cdn.discordapp.com/attachments/1038878061766135880/1038878120301842492/logo_clean.png?ex=65edf7a5&is=65db82a5&hm=e81b778f82f43d18f8219002586bb9e1b23199eb40c0834b7816807e2fc0a28a&">[Discord Server](https://discord.gg/ZeYhYQkeFn)
+This add-on is a one-in-all tool for players taking advantage of multiple accounts. If there is something that you want your character to be able to do, this probably has it!
 
 ## What is a BP?
 The term BP, was something Kanobrown (Lakshmi) referred to his friends by. I named the add-on after him.  
 
-![Kanobrown (Lakshmi)](https://media.discordapp.net/attachments/1038878061766135880/1038882961191358495/unknown.png?width=699&height=676)  
+<kbd align="center"><img width="250" height="300" src="https://cdn.discordapp.com/attachments/1038878061766135880/1038882961191358495/unknown.png?ex=65edfc27&is=65db8727&hm=1f7aca97626c1ace9d58b3226a39761b72720db717e5b1582a370e726a80a05b"></kbd>  
 **`On September 3rd, 2021 he passed, and this will always be in memory of him.`**
 
-## New Features!
-* Rewritten from the ground up.
-* No more commands! Everything is controlled through a client, though commands will still be available.
-* Add-on now has an entire UI overhaul. 
-* Planned features will include things like automated farming, leveling, and much much more.
-
 ## Buddypal Client
-
-New UI Updates!
-![Buddypal (Client)](https://cdn.discordapp.com/attachments/1192968631420731513/1197360039095181462/bp_0044.gif?ex=65bafb6f&is=65a8866f&hm=c9129e19c8186c514734e4a46ab9d525e9590bc9d6e4767e6377616b2ec0bcf7&)   
+I am now making this public access, but the addon & application are still under heavy development. There are still many features missing and more to come. If you choose to login to access tools that are loaded remotely please remember one thing: I do not offer a way to reset passwords or account info at this time so please remember your password.
 
 # WARNING.
 This add-on is in no way complete, and is currently in development stages. If you attempt to use the development build, there may be issues, un-intended exploits, or even un-intended POS warping.

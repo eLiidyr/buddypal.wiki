@@ -1,10 +1,10 @@
-# < BUDDYPAL > <img align="center" width="40" height="40" src="https://cdn.discordapp.com/attachments/1038878061766135880/1038878120301842492/logo_clean.png?ex=65edf7a5&is=65db82a5&hm=e81b778f82f43d18f8219002586bb9e1b23199eb40c0834b7816807e2fc0a28a&">[Discord Server](https://discord.gg/ZeYhYQkeFn)
+# < BUDDYPAL > <img align="center" width="40" height="40" src="https://cdn.discordapp.com/attachments/1038878061766135880/1038878120301842492/logo_clean.png?ex=6692c325&is=669171a5&hm=7051118e51108f01bd3e53ff015c6472e31dbfd9b8d1bfab73daab86219ee2e9&">[Discord Server](https://discord.gg/ZeYhYQkeFn)
 This add-on is a one-in-all tool for players taking advantage of multiple accounts. If there is something that you want your character to be able to do, this probably has it!
 
 ## What is a BP?
 The term BP, was something Kanobrown (Lakshmi) referred to his friends by. I named the add-on after him.  
 
-<kbd align="center"><img width="250" height="300" src="https://cdn.discordapp.com/attachments/1038878061766135880/1038882961191358495/unknown.png?ex=65edfc27&is=65db8727&hm=1f7aca97626c1ace9d58b3226a39761b72720db717e5b1582a370e726a80a05b"></kbd>  
+<kbd align="center"><img width="250" height="300" src="https://media.discordapp.net/attachments/1038878061766135880/1038882961191358495/unknown.png?ex=6692c7a7&is=66917627&hm=159074b8659afd4a563534f648ff19e9c748b0a5ae14f0a7eb26b4706aa741c1&=&format=webp&quality=lossless&width=699&height=676"></kbd>  
 **`On September 3rd, 2021 he passed, and this will always be in memory of him.`**
 
 ## Buddypal Client

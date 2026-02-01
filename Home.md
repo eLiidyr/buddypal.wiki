@@ -10,6 +10,15 @@ The term BP, was something Kanobrown (Lakshmi) referred to his friends by. I nam
 ## Requirements.
 You will need to be a member of our Discord server, and have a valid subscription in order to use the application. If you are interested in helping develop the application, there are limited tester slots that will have a free subscription, and limit access to help develop the application. If you would like to be a tester, reach to me on Discord.
 
+This tool currently only works with Windower, and Windows. Extra components may be required to load the application.
+
+## Installation.
+Once you have a valid subscription, you can open a terminal and `cd` to your Windower folder. From there you will clone the application in to the addons folder.  
+Example:
+- `C:\Windower\addons> git clone https://github.com/eLiidyr/buddypal.git`
+- You can then start the desktop application and login.
+- Once you log in, you can then load the addon using `//lua l buddypal`
+
 # WARNING.
 This tool is currently in alpha stages, and currently in heavy development; there may be issues, un-intended exploits, or even un-intended POS warping.
 

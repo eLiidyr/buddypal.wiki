@@ -1,4 +1,4 @@
-# <img align="center" width="40" height="40" src="https://media.discordapp.net/attachments/1038878061766135880/1467311679938367594/icon_bw.png?ex=697febfd&is=697e9a7d&hm=12341c8a306df860e5f7a79bc52e944233663228373616b1ba5a7463e408fd79&=&format=webp&quality=lossless"> Buddypal >> [Discord Server](https://discord.gg/ZeYhYQkeFn)
+# <img align="center" width="40" height="40" src="https://cdn.discordapp.com/attachments/1038878061766135880/1467311679938367594/icon_bw.png?ex=697febfd&is=697e9a7d&hm=12341c8a306df860e5f7a79bc52e944233663228373616b1ba5a7463e408fd79&=&format=webp&quality=lossless"> Buddypal >> [Discord Server](https://discord.gg/ZeYhYQkeFn)
 Buddypal is a dekstop application, & addon that has a laundry list of tools and features to help you get the most out of your subscription. Tools for multiboxing, questing, QoL features, automated task, and many more!
 
 ## What is a BP?

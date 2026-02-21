@@ -8,7 +8,7 @@ The term BP, was something Kanobrown (Lakshmi) referred to his friends by. I nam
 **`On September 3rd, 2021 he passed, and this will always be in memory of him.`**
 
 ## Requirements.
-You will need to be a member of our Discord server, and have a valid subscription in order to use the application. If you are interested in helping develop the application, there are limited tester slots that will have a free subscription, and limit access to help develop the application. If you would like to be a tester, reach to me on Discord.
+You will need to be a member of our Discord server, and have a valid subscription in order to use the application. If you are interested in helping develop the application, there are limited number of tester roles that will have a free subscription, and special access to help develop the application. If you would like to be a tester, reach to me on Discord.
 
 This tool currently only works with Windower, and Windows. Extra components may be required to load the application.
 

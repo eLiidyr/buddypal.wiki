@@ -4,7 +4,7 @@ Buddypal is a dekstop application, & addon that has a laundry list of tools and 
 ## What is a BP?
 The term BP, was something Kanobrown (Lakshmi) referred to his friends by. I named this after him.  
 
-<kbd align="center"><img width="250" height="300" src="https://cdn.discordapp.com/attachments/1038878061766135880/1038882961191358495/unknown.png?ex=699aa267&is=699950e7&hm=40f5719d113abcaede240243e2e540b2e8b1e59a4daaedad917812e98bb1a0a6&"></kbd>  
+<kbd align="center"><img width="250" height="300" src="https://cdn.discordapp.com/attachments/1038878061766135880/1038882961191358495/unknown.png?ex=699bf3e7&is=699aa267&hm=84f7b13649dd515ec38ce97ca987ec34ea4aab722e07c6c08c2cdfee04d512dc&"></kbd>  
 **`On September 3rd, 2021 he passed, and this will always be in memory of him.`**
 
 ## Requirements.

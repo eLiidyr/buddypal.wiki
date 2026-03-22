@@ -18,8 +18,7 @@ The term BP, was something Kanobrown (Lakshmi) referred to his friends by. I nam
 ## Requirements.
 You will need to be a member of our Discord server, and have a valid subscription in order to use the application. If you are interested in helping develop the application, there are limited number of tester roles that will have a free subscription, and special access to help develop the application. If you would like to be a tester, reach to me on Discord.
 
-This tool currently only works with Windower, and Windows. Extra components may be required to load the application.
-See the Discord server for more instructions.
+This tool currently only works with Windower. See the Discord server for more instructions.
 
 # WARNING.
 This tool is currently in alpha stages, and currently in heavy development; there may be issues, un-intended exploits, or even un-intended POS warping.

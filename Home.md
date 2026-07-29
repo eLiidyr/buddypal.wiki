@@ -1,36 +1,31 @@
-# <img align="center" width="40" height="40" src="https://cdn.discordapp.com/attachments/1038878061766135880/1467311679938367594/icon_bw.png?ex=69c12e3d&is=69bfdcbd&hm=b1955cf2d1924f2a28b5d5f31ec09622f4bea28967e5e1bd322395199f84bed8&"> Buddypal >> [Discord Server](https://discord.gg/ZeYhYQkeFn)
-Buddypal is a web application, & addon that has a laundry list of tools and features to help you get the most out of your subscription. Tools for multiboxing, questing, automated task, and many more!
+# Buddypal Wiki
 
-Here is a small list:
-* Mini-display to see all accounts at a glimpse.
-* Live character vitals display.
-* Profile editor based on Unreal Engines: Blueprints.
-* Inventory Manager.
-* Settings Manager.
-* and more coming!
+Buddypal is a companion desktop app and Windower addon for Final Fantasy XI. The desktop app connects to your running game client(s) and gives you a multibox character dashboard, combat and event automation builders, bag/inventory profiles, background NPC-trading task automation, a combat parser (DPS meter), GearSwap set building, and a marketplace for official profiles and account listings.
 
-## What is a BP?
-The term BP, was something Kanobrown (Lakshmi) referred to his friends by. I named this after him.  
+> Buddypal is unofficial third-party software, not affiliated with or endorsed by Square Enix. As with any third-party tool, using it carries some risk under the game's terms of service.
 
-<kbd align="center"><img width="250" height="300" src="https://cdn.discordapp.com/attachments/1038878061766135880/1038882961191358495/unknown.png?ex=69c186a7&is=69c03527&hm=96ce910e260d132ff109b69d28074ad165179fe3ec17fd4f61168ac546ba8a38&"></kbd>  
-**`On September 3rd, 2021 he passed, and this will always be in memory of him.`**
+## New here? Start with these two pages, in order
 
-## Requirements.
-You will need to be a member of our Discord server, and have a valid subscription in order to use the application. If you are interested in helping develop the application, there are limited number of tester roles that will have a free subscription, and special access to help develop the application. If you would like to be a tester, reach to me on Discord.
+1. **[Installation](Installation)** — download the desktop app, sign in with Discord, and install the in-game addon.
+2. **[Getting-Started](Getting-Started)** — connect your first character and get a tour of the main window.
 
-This tool currently only works with Windower. See the Discord server for more instructions.
+## Feature Guides
 
-# WARNING.
-This tool is currently in alpha stages, and currently in heavy development; there may be issues, un-intended exploits, or even un-intended POS warping.
+| Page | What it covers |
+|---|---|
+| **[Combat Builder](Combat-Builder)** | Build "if this, then do that" combat rotations that play themselves. |
+| **[Event Builder](Event-Builder)** | Drag-and-drop automation for everything outside the fight — movement, NPC interaction, party support, reacting to game events. |
+| **[Inventory and Bag Profiles](Inventory-and-Bag-Profiles)** | View your bags live, and automate treasure pool voting, dropping, moving, and selling items. |
+| **[Task Manager Automations](Task-Manager-Automations)** | Background NPC-trading and shopping errands you start with one click. |
+| **[Combat Parser](Combat-Parser)** | A built-in DPS meter and combat log. |
+| **[Marketplace](Marketplace)** | Browse official Combat/Event Profiles and FFXI accounts listed for sale. |
 
-**PLEASE USE AT YOUR OWN RISK!**
+Beyond these, the app also includes an interactive Map, Menu Editor, Camp Builder, Gearswap Editor, Bazaar tools, a Packet Viewer, Records of Eminence tracking, and Treasure Pool tracking — all reachable from the nav menu once you're in the app. See [Getting-Started](Getting-Started) for the full tour.
 
-Here is some media of the application.
+## Something not working?
 
-<kbd align="center"><img width="250" height="300" src="https://cdn.discordapp.com/attachments/1038878061766135880/1485368421578445010/image.png?ex=69c19ca4&is=69c04b24&hm=82fba4ed7668d34718277eb67e19375645b8ed3a17a759ce3d3a52e820e30e9c&"></kbd>
+Check **[Troubleshooting and FAQ](Troubleshooting-and-FAQ)** — it covers the most common install and connection snags, plus general questions about subscriptions, pricing, and safety.
 
-<kbd align="center"><img width="250" height="300" src="https://cdn.discordapp.com/attachments/1038878061766135880/1485368507360219256/image.png?ex=69c19cb8&is=69c04b38&hm=7ca292dc50fff7f42efaf45c77b165742c483149235f62b774aa07134aa6bbde&"></kbd>
+## In Memory
 
-<kbd align="center"><img width="250" height="300" src="https://cdn.discordapp.com/attachments/1038878061766135880/1485368607016747128/image.png?ex=69c19cd0&is=69c04b50&hm=59055da77fff1687344334f73610692ec0d52204944fb3ee72f2a43f4b521b68&"></kbd>
-
-<kbd align="center"><img width="250" height="300" src="https://cdn.discordapp.com/attachments/1038878061766135880/1485369368215814318/image.png?ex=69c19d86&is=69c04c06&hm=4855b7bbfd48dea292f2a26f2ad9394504221d5e4a663f2e72dddd11e4f1c910&"></kbd>
+The term "BP" comes from Kanobrown (Lakshmi), who used it to refer to his friends. He passed away on September 3rd, 2021 — this project carries his name in memory of him.

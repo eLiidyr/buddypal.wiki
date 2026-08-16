@@ -60,14 +60,26 @@ The sequences it replays aren't recorded inside the Event Builder itself — you
 
 As with the packet-event tools above, this works by intercepting and injecting real menu network traffic, and the app flags it in-app as advanced/ToS-gray for the same reason.
 
-## Camp Profiles
+## Camp
 
-A **Camp** is a saved spot on the map — a center point plus a set of rings (camp, pull, leash, and safe radius) — that your automation can check against or return to automatically. Attach a Camp Profile to your Event Profile and you can build logic like "am I still near camp?" or "did I pull something too far away?" — effectively giving your character a home base it knows how to defend and come back to.
+Camp isn't a separate saved profile — it's a **Camp** tab authored directly inside your Event Profile: a set of concentric rings (camp, pull, leash, and safe radius) that your automation can check against. Build logic like "am I still near camp?" or "did I pull something too far away?" — effectively giving your character a home base it knows how to defend and come back to. Camp and Pull radius conditions can also check a resolved *target's* position instead of only your own (e.g. "is this party member inside the pull radius"), and there are conditions that count how many party members currently sit inside a given ring.
+
+The camp center itself isn't saved ahead of time — you set it live, in-game, with **Set Camp Here** / **Set Rest Here** actions each session. The **Active Settings** manager (see below) shows the camp position currently in effect on a connected character.
 
 ## Target Profiles
 
-A **Target Profile** is a saved, zone-specific list of targets — built by picking real NPCs and monsters out of that zone, or by matching them with a name pattern — that your Event Profile can attach and pull from whenever it needs to pick something to engage, interact with, or otherwise act on. Instead of your automation guessing at what's nearby, it targets from a list you curated yourself.
+A **Target Profile** is a zone-specific list of targets — built by picking real NPCs and monsters out of that zone, or by matching them with a name pattern — authored directly inside your Event Profile's own **Targets** tab and pulled from whenever it needs to pick something to engage, interact with, or otherwise act on. Instead of your automation guessing at what's nearby, it targets from a list you curated yourself. Target-picking conditions can also **exclude** specific targets (Current Target, Battle Target, Addon Target, Assist Target) from being picked — useful for something like "the nearest enemy that isn't what I'm already fighting."
+
+## Active Settings
+
+The **Active Settings** manager (Managers → Active Settings) shows and lets you live-edit a connected character's *currently running* target list, camp position, and any custom profile variables the profile's author defined — without touching the saved profile itself. It's a read/edit view of what's in effect right now, not a place to build a new profile.
+
+## Loading onto a Character
+
+Loading an Event Profile onto a character opens a dialog that lets you optionally swap in a different Combat Profile or Inventory Profile just for that load, instead of always applying whichever ones the profile's author attached. The profile manager itself is a full-width, searchable, paginated list — hover a listing for a quick description preview, and right-click a profile for the full action menu (Open & Edit, Details, Load on a character, Unload everywhere, Delete).
+
+Reconnecting the desktop app no longer auto-reloads whatever Event Profile was last running on a character — it only (re)starts once you explicitly load it again, or a currently-open [Schedule Manager](Getting-Started) window loads it. Changing or clearing a character's Event Profile no longer disturbs an already-running [Combat Profile](Combat-Builder) on the same character, and vice versa.
 
 ## Where to Go Next
 
-Once you've got a profile built, pair it with a [Combat Builder](Combat-Builder) rotation for full coverage, or check [Task-Manager-Automations](Task-Manager-Automations) for other automation options. If something isn't behaving the way you expect, [Troubleshooting-and-FAQ](Troubleshooting-and-FAQ) is the next stop.
+Once you've got a profile built, pair it with a [Combat Builder](Combat-Builder) rotation for full coverage, set up a [Reaction](Global-Reactions) to auto-load it, or check [Task-Manager-Automations](Task-Manager-Automations) for other automation options. If something isn't behaving the way you expect, [Troubleshooting-and-FAQ](Troubleshooting-and-FAQ) is the next stop.

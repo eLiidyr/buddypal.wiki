@@ -43,11 +43,15 @@ The desktop app quietly checks GitHub for a newer release on launch and only sho
 
 Buddypal's installer isn't code-signed, so Windows SmartScreen will show a "Windows protected your PC" warning the first time you run it. This is expected for an independently distributed tool — click **More info**, then **Run anyway** to continue. See [Installation](Installation) for the full setup steps.
 
+### The sign-in confirmation code doesn't match, or I never started a sign-in
+
+During Discord login, the desktop app shows a short code, and the browser's "Confirm sign-in" page shows one too — you're expected to check they match before clicking confirm. **If they don't match, or you didn't just start a sign-in from Buddypal yourself, close the browser tab instead of confirming it** — this step exists specifically to stop someone else's sign-in attempt from being approved as if it were yours. See [Installation](Installation) for the full login walkthrough.
+
 ## FAQ
 
 ### What is Buddypal?
 
-Buddypal is a companion desktop app and Windower addon for Final Fantasy XI. The desktop app connects to your running game client(s) and gives you tools like a multibox character dashboard, combat and event automation builders, bag/inventory profiles, background NPC-trading task automation, a combat parser (DPS meter), GearSwap set building, and a marketplace for official profiles and account listings — see [Getting Started](Getting-Started) for a tour of the main features, or the dedicated pages for [Combat Builder](Combat-Builder), [Event Builder](Event-Builder), [Inventory and Bag Profiles](Inventory-and-Bag-Profiles), [Task Manager Automations](Task-Manager-Automations), [Combat Parser](Combat-Parser), and [Marketplace](Marketplace).
+Buddypal is a companion desktop app, mobile companion site, and Windower addon for Final Fantasy XI. The desktop app connects to your running game client(s) and gives you tools like a multibox character dashboard, combat and event automation builders, a crafting manager, bag/inventory profiles, background NPC-trading task automation, a combat parser (DPS meter), GearSwap set building, automatic completion tracking, and a marketplace for official profiles — see [Getting Started](Getting-Started) for a tour of the main features, or the dedicated pages for [Combat Builder](Combat-Builder), [Event Builder](Event-Builder), [Reactions](Global-Reactions), [Craft Manager](Craft-Manager), [Progress Tracking](Progress-Tracking), [Inventory and Bag Profiles](Inventory-and-Bag-Profiles), [Task Manager Automations](Task-Manager-Automations), [Combat Parser](Combat-Parser), [Marketplace](Marketplace), and the [Mobile App](Mobile-App).
 
 ### Is Buddypal safe to use? Does it violate FFXI's Terms of Service?
 

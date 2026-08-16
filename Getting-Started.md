@@ -48,17 +48,20 @@ As soon as the addon connects, a character card appears automatically on the Hom
 Across the top of the window is the navigation bar:
 
 - **Tasks** — opens the Task Manager directly
+- **Reactions** — opens [Reactions](Global-Reactions) directly, for standing per-character automation rules
 - **Parser** — opens the combat Parser directly
-- **Editors** (dropdown) — Event Builder, Combat Builder, Targets Editor, Camp Builder, Gearswap Editor
-- **Menus** (dropdown) — Menu Editor, Build
+- **Managers** (dropdown) — Event Manager, Combat Manager, Menu Manager, Gearswap Manager, Schedule Manager, Records Manager, Fishing Manager, Craft Manager, Active Settings
 - **Map** — the interactive map
 - **Inventory** — your connected characters' bags
 - **Treasure** — Treasure Pool tracking
-- **Records** — Records of Eminence
+- **Records** — the read-only Records of Eminence overview (managing active objectives is done from the Records Manager, above)
+- **Progress** — automatic completion tracking; see [Progress Tracking](Progress-Tracking)
 - **Bazaar** — bazaar/vendor tools
 - **Packets** — the packet viewer
-- **Marketplace** (dropdown) — Event Profiles, Combat Profiles, Accounts
+- **Marketplace** (dropdown) — Event Profiles, Combat Profiles
 - **Settings** (dropdown) — Preferences
+
+Camp and Target setup aren't separate tools anymore — you author them directly inside an Event Profile (its own Camp and Targets tabs in the [Event Builder](Event-Builder)), and the **Active Settings** panel under Managers lets you view/live-edit whatever's currently running on a connected character without touching the saved profile.
 
 Your Discord avatar, username, and a Logout button sit on the right-hand side of the title bar.
 
@@ -90,15 +93,23 @@ Buddypal is organized into a handful of major tools, each with its own wiki page
 
 **[Event Builder](Event-Builder)** — create custom automated event sequences for your character to carry out on its own.
 
+**[Reactions](Global-Reactions)** — standing per-character rules that run independent of any loaded profile, often used to auto-load one.
+
+**[Craft Manager](Craft-Manager)** — a recipe browser checked against your inventory, automatic synthesis tracking, and an optional automated crafting queue.
+
+**[Progress Tracking](Progress-Tracking)** — automatic completion tracking across Records of Eminence and a long list of other categories, plus sharing.
+
 **[Task Manager & Automations](Task-Manager-Automations)** — track and manage tasks and automations running across your connected characters.
 
 **[Inventory and Bag Profiles](Inventory-and-Bag-Profiles)** — view your connected characters' inventories in one place and manage bag/gear profiles.
 
 **[Combat Parser](Combat-Parser)** — a live combat log parser for tracking damage, healing, and other combat statistics as you play.
 
-**[Marketplace](Marketplace)** — browse ready-made Combat Profiles and Event Profiles published by the Buddypal team, plus FFXI accounts listed for sale.
+**[Marketplace](Marketplace)** — browse ready-made Event Profiles published by the Buddypal team, and Combat Profiles from both the team and other subscribers.
 
-Beyond those, the app also includes an interactive Map, Menu Editor, Camp Builder, Gearswap Editor, Bazaar tools, a Packet Viewer, Records of Eminence tracking, and Treasure Pool tracking — all reachable from the nav menu above. These don't have dedicated wiki pages yet, but they follow the same character-card-driven workflow as everything else: connect a character, then pick it from the relevant dropdown in that tool.
+**[Mobile App](Mobile-App)** — a phone-friendly companion site for checking in on and remote-controlling your characters.
+
+Beyond those, the app also includes an interactive Map, Menu Manager, Gearswap Editor, Bazaar tools, a Packet Viewer, a Records Manager, and Treasure Pool tracking — all reachable from the nav menu above. These don't have dedicated wiki pages yet, but they follow the same character-card-driven workflow as everything else: connect a character, then pick it from the relevant dropdown in that tool.
 
 ## Tiers and Subscriptions
 

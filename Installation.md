@@ -29,8 +29,12 @@ Once installation finishes, launch Buddypal.
 
 When Buddypal opens for the first time, you'll see a **Sign in to continue** panel with a single button: **Login with Discord**.
 
-1. Click **Login with Discord**. The button will show a spinner ("Connecting…") while your browser opens to complete Discord's normal authorization flow.
-2. Approve the authorization in your browser, then return to the app.
+1. Click **Login with Discord**. The button shows a spinner ("Connecting…"), and the app displays a short confirmation code (e.g. `A7C-9KP`) right underneath it.
+2. Your browser opens to Discord's normal authorization flow — log in and approve as usual.
+3. After approving, the browser shows a **"Confirm sign-in"** page with a code of its own and a **"Yes, that's my code — sign me in"** button. **Check that this code matches the one shown in the desktop app** before clicking it.
+4. Once confirmed, the browser shows a success page and the desktop app finishes signing you in on its own — just switch back to it.
+
+This confirmation-code step exists to make sure it's really you completing the sign-in your desktop app started. **If the two codes don't match, or you didn't start a sign-in from Buddypal yourself, close the browser tab instead of confirming it.**
 
 If sign-in fails for any reason, a plain error message appears under the button — try again, and see [Troubleshooting-and-FAQ](Troubleshooting-and-FAQ) if it keeps failing.
 
@@ -84,5 +88,7 @@ Watch your chat log for a colored line like:
 That confirms the addon loaded successfully and tells you which version/channel is running.
 
 If Buddypal isn't open yet (or hasn't connected) when you load the addon, after about 30 seconds you'll see a chat message letting you know the desktop app isn't connected, prompting you to start Buddypal and run `//lua reload bpx`. Just start (or reconnect) the desktop app, then run that command in-game. Any other startup issues will appear in chat prefixed `[BPX] WARNING:`.
+
+**Don't want to type `//lua load bpx` every session?** Turn on **Load BPX on Start** under Settings → Commonly Used — it adds the load command to Windower's own startup script for you, so the addon loads automatically every time Windower starts. Turning it off removes it again.
 
 Once you see the "Core loaded" line, you're fully set up — head to [Getting-Started](Getting-Started) for a tour of what to do next. If something isn't working as described here, check [Troubleshooting-and-FAQ](Troubleshooting-and-FAQ).

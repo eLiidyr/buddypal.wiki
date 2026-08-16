@@ -8,16 +8,16 @@ You'll need at least one character connected to the app (see [Getting-Started](G
 
 ## The Available Tasks
 
-The Task Manager currently includes eight tasks:
+The Task Manager currently includes twelve tasks:
 
 ### Sparks — Acheron Shields
-Buys Acheron Shields from a nearby Sparks-of-Eminence exchange NPC, then sells them for gil while you're idle.
+Buys Acheron Shields from a nearby Sparks-of-Eminence exchange NPC, then sells them for gil while you're idle. Has an **auto-sell** opt-out checkbox if you'd rather keep what it buys instead of always selling it (on by default).
 
 ### Accolades — Prize Powders
-Buys Prize Powders from a nearby Accolades exchange NPC, then sells them for gil while you're idle.
+Buys Prize Powders from a nearby Accolades exchange NPC, then sells them for gil while you're idle. Also has an auto-sell opt-out checkbox.
 
 ### Conquest — Centurion's Axes
-Buys Centurion's Axes with Conquest Points from a nearby conquest overseer, then sells them for gil while you're idle.
+Buys Centurion's Axes with Conquest Points from a nearby conquest overseer, then sells them for gil while you're idle. Also has an auto-sell opt-out checkbox.
 
 ### Gobbie Box
 Trades your Gobbie Box keys into a nearby Gobbie Box NPC, repeating until you're out of matching keys. Nothing is sold as part of this task.
@@ -33,6 +33,20 @@ Trades Zinc Ore to the NPC Talib for fame, four at a time from a single stack.
 
 ### Use Bead / Silt Pouches
 Uses up every Escha currency pouch (Bead Pouch / Silt Pouch) in your inventory, one at a time, until none remain. No NPC is needed for this one — just stand idle and let it run.
+
+### Trust — Learn Ciphers
+Trades every unlearned Trust Cipher in your inventory to the nearest Alter Ego NPC (Gondebaud, Clarion Star, or Wetata), skipping any Trust you already know, until none remain.
+
+### Use Unlearned Scrolls
+Uses every magic scroll in your inventory whose spell you haven't learned yet, one at a time, while you stand idle. No NPC needed.
+
+### Home Point Collector
+Walks your character to every still-missing Home Point in your current zone and registers it automatically, one at a time, then stops. Shows how many are still missing in your current zone and across all zones. Requires a walkable nav mesh for the zone and at least one prior zone-in so Buddypal has the travel data it needs — you'll get a clear on-screen reason if either is missing. A failed or unreachable Home Point is skipped rather than stopping the run, and you can **Stop** the collector at any time.
+
+### Survival Guide Collector
+The same idea as Home Point Collector, but for each zone's Survival Guide.
+
+Trading, registering, and shopping tasks like these are separate from the [Craft Manager](Craft-Manager)'s own optional automated queue and from the [Fishing Manager](Fishing-Manager)'s automation — but all of them report their running status through the same character card / Task Manager status system described below.
 
 ## Starting, Monitoring, and Stopping a Task
 

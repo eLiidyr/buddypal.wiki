@@ -1,20 +1,24 @@
 # Marketplace
 
-The Marketplace is where you find ready-made Combat Profiles and Event Profiles made by the Buddypal team, plus a separate section for browsing FFXI accounts listed for sale. It's built into the desktop app — no external site to visit.
+The Marketplace is where you find ready-made Combat Profiles and Event Profiles made by the Buddypal team. It's built into the desktop app — no external site to visit, and it's also browsable from the [Mobile App](Mobile-App).
 
 ## What you'll find there
 
-The Marketplace has a few tabs:
+The Marketplace has two sections:
 
 - **Event Profiles** — automation profiles built with the [Event Builder](Event-Builder), covering packet-driven triggers, menu automations, and other event-based behavior.
 - **Combat Profiles** — gambit-style combat automations built with the [Combat Builder](Combat-Builder).
-- **Account Profiles** — showcase listings of an FFXI character/account's overall progress (job levels, missions, key items, spells, gear and weapon completion, and an overall progress score), some of which are also listed for sale as real accounts.
 
-Event Profiles and Combat Profiles each have their own **Marketplace** (public/browsable) tab, an **Installed** tab for profiles you've already grabbed, and a **Purchases** tab showing your past transactions. Account Profiles work a bit differently — see the Account Profiles section below.
+Each has its own **Marketplace** (public/browsable) tab, an **Installed** tab for profiles you've already grabbed, and a **Purchases** tab showing your past transactions. Listings page through in batches instead of one long scroll, and hovering one shows a quick description preview before you click in.
+
+> Looking for account progress/completion tracking? That moved to its own **[Progress Tracking](Progress-Tracking)** page — publishing and sharing your own character's progress is open to every subscriber now, separate from the Marketplace described here.
 
 ## Browsing and installing profiles
 
-Open the Marketplace from the desktop app, pick the Event Profiles or Combat Profiles tab, and browse (or search) the public listings. Every listing you see there is an **official Buddypal-published profile** — there's currently no player-to-player publishing, so you're always installing something made by the team rather than a random other user's upload.
+Open the Marketplace from the desktop app, pick the Event Profiles or Combat Profiles tab, and browse (or search) the public listings.
+
+- **Event Profiles** in the Marketplace are official Buddypal-published listings only — you're always installing something made by the team.
+- **Combat Profiles** can be published by any subscriber, for free, straight from the [Combat Builder](Combat-Builder) — so the Combat Profile Marketplace can include both official team listings and ones other players have made public, alongside each other. Setting a price on a listing (making it a paid purchase rather than a free install) is still something only the team does.
 
 For each listing you can:
 
@@ -34,17 +38,16 @@ Some official profiles are free, and some are paid — this page won't quote you
 
 If you've installed a public profile, you can rate it 1–5 stars from the Marketplace — your rating can be changed later if you want to update it, and it contributes to the profile's overall rating.
 
-## Account Profiles (browsing accounts for sale)
+## Account sale listings
 
-The **Account Profiles** section is a bit different — it's a browsable showcase of FFXI character/account progress (levels, missions, quests, key items, gil and currencies, gear/relic/artifact/empyrean/ultimate weapon completion, and an overall progress grade), built from data the desktop app has recorded for that character.
-
-Some Account Profiles are also listed for sale. If you buy one, the listing is marked sold, you're shown the character's name, and the actual account handover happens **manually between buyer and seller over Discord** — Buddypal never transfers your FFXI login credentials itself; it only records the transaction and reveals the name to the buyer.
-
-As with Combat/Event Profiles, creating or selling your own Account Profile listing isn't something available in the normal app — you can browse and buy, but not publish one yourself.
+Separately from the free profile browsing above, the team occasionally curates a small number of FFXI account listings for real-money sale, built from the same completion data described on the [Progress Tracking](Progress-Tracking) page. If you buy one, the listing is marked sold, you're shown the character's name, and the actual account handover happens **manually between buyer and seller over Discord** — Buddypal never transfers your FFXI login credentials itself; it only records the transaction and reveals the name to the buyer. Publishing your own character's progress for anyone to view (via [Progress Tracking](Progress-Tracking)) is open to everyone; listing one for real-money sale is a separate, team-curated process, not something available to set up yourself in the normal app.
 
 ## Building your own profiles
 
-Anything you build yourself with the [Combat Builder](Combat-Builder) or [Event Builder](Event-Builder) is private to your own account by default — a great way to back up and sync your own automations across your devices, but it won't appear in the public Marketplace for other players to find. If you want new official content added to the Marketplace, that's something to raise with the Buddypal team rather than something you can self-publish from the builder.
+Anything you build yourself with the [Combat Builder](Combat-Builder) or [Event Builder](Event-Builder) is private to your own account by default — a great way to back up and sync your own automations across your devices, and it stays that way unless you choose to publish it.
+
+- **Combat Profiles** can be marked public right from the Combat Builder, putting them in the browsable Combat Profile Marketplace for anyone to install, for free.
+- **Event Profiles** stay private-only from the builder — publishing one to the Marketplace isn't self-service; if you've built something you think belongs there, that's a conversation to have with the Buddypal team.
 
 ## A note on cost
 
@@ -54,4 +57,5 @@ Buddypal has an optional paid subscription (handled entirely through Discord —
 
 - [Combat Builder](Combat-Builder) — build your own combat automation profiles
 - [Event Builder](Event-Builder) — build your own event/packet automation profiles
+- [Progress Tracking](Progress-Tracking) — automatic character completion tracking and free profile sharing
 - [Troubleshooting and FAQ](Troubleshooting-and-FAQ) — subscription and access questions

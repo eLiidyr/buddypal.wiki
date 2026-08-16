@@ -63,7 +63,7 @@ Buddypal's core features are gated behind paid subscription tiers set up through
 
 ### Where can I get help?
 
-The Buddypal Discord server is the place to go for support, bug reports, and general questions: [DISCORD_INVITE_LINK]. It's also where subscriptions are set up and managed.
+The Buddypal Discord server is the place to go for support, bug reports, and general questions: [discord.gg/ZeYhYQkeFn](https://discord.gg/ZeYhYQkeFn). It's also where subscriptions are set up and managed.
 
 ### How do I update the desktop app?
 

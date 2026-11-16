@@ -1,39 +1,62 @@
-# Buddypal Wiki
+# Buddypal
 
-Buddypal is a companion desktop app, mobile companion site, and Windower addon for Final Fantasy XI. The desktop app connects to your running game client(s) and gives you a multibox character dashboard, combat and event automation builders, a crafting manager, bag/inventory profiles, background NPC-trading task automation, a combat parser (DPS meter), GearSwap set building, automatic completion tracking, and a marketplace for official profiles.
+Buddypal is a companion for Final Fantasy XI on Windows. It has two halves that work together:
 
-> Buddypal is unofficial third-party software, not affiliated with or endorsed by Square Enix. As with any third-party tool, using it carries some risk under the game's terms of service.
+- **The launcher**, a desktop app where you sign in, start your characters, set up how they fight and see how each game is doing.
+- **The in-game part**, which runs inside each game you start from the launcher and plays alongside you: it picks fights, keeps a camp, uses your abilities and weapon skills, eats your food and rests when it should.
 
-## New here? Start with these two pages, in order
+You set things up in the launcher with forms and maps, never with scripts or typed commands, and send them to your characters with one button.
 
-1. **[Installation](Installation)** — download the desktop app, sign in with Discord, and install the in-game addon.
-2. **[Getting-Started](Getting-Started)** — connect your first character and get a tour of the main window.
+> Buddypal is unofficial third-party software. It is not affiliated with or endorsed by Square Enix. Using any third-party tool with FFXI carries some risk under the game's terms of service. See the [FAQ](FAQ) before you start.
 
-## Feature Guides
+![The launcher's Play page](images/home.png)
+
+## Where Buddypal stands
+
+Buddypal is new, and every feature has to pass a real in-game test before it is switched on for members. This wiki follows the same rule:
+
+- Pages and sections without a notice describe features that **have been proven in game**.
+- Anything marked **In testing** is built but still being tested. It is listed on [Coming soon](Coming-Soon) with what it will do.
+
+## Highlights
+
+- **Start all your characters from one place.** Each game you start shows up in the launcher with its character's name. Run as many at once as your plan allows. See [The launcher](The-Launcher).
+- **Less PlayOnline.** The opening movie and the menus after you log in are skipped, so the game starts sooner. You still type your own PlayOnline password: Buddypal never asks for it.
+- **A warning before a patch.** The launcher can tell you when PlayOnline or FFXI is about to update, before you start several games into it.
+- **Check this PC.** One page checks what decides whether a launch works and offers fixes.
+- **Standard combat.** A form of pages (targeting, camp, abilities, weapon skills, food, resting and more) that your character follows while it fights. See [Standard combat](Standard-Combat).
+- **Camps on a real map.** Place your camp, its leash and a safe spot on a 3D map of the zone, and link camps so your character moves on to the next one. See [Camp and targeting](Camp-and-Targeting).
+- **Real walking.** Your character walks with proper pathfinding over maps built from your own game files: around walls, through doors and across zone lines.
+- **A small window in game.** Frame-rate cap, a ring at your feet, the taskbar icon and more. See [The in-game window](The-In-Game-Window).
+
+![Standard combat in the launcher](images/standard-overview.png)
+
+### On the way
+
+Loot and Records of Eminence, the Parse tab, crafting, fishing, bots, Corsair rolls, Geomancy, Beastmaster, Puppetmaster automaton sets, EXP items, Treasure Caskets, Reactions, Follow me and more are built and in testing. See [Coming soon](Coming-Soon).
+
+## Quick links
 
 | Page | What it covers |
 |---|---|
-| **[Combat Builder](Combat-Builder)** | Build "if this, then do that" combat rotations that play themselves. |
-| **[Event Builder](Event-Builder)** | Drag-and-drop automation for everything outside the fight — movement, NPC interaction, party support, reacting to game events. |
-| **[Reactions](Global-Reactions)** | Standing per-character rules that run independent of any loaded profile — often used to auto-load one. |
-| **[Craft Manager](Craft-Manager)** | A recipe browser checked against your live inventory, automatic synthesis tracking, and an optional automated crafting queue. |
-| **[Progress Tracking](Progress-Tracking)** | Automatic completion tracking — Records of Eminence, zones, and a long list of other checklist categories — plus sharing your progress. |
-| **[Inventory and Bag Profiles](Inventory-and-Bag-Profiles)** | View your bags live, and automate treasure pool voting, dropping, moving, and selling items. |
-| **[Task Manager Automations](Task-Manager-Automations)** | Background NPC-trading and shopping errands you start with one click. |
-| **[Combat Parser](Combat-Parser)** | A built-in DPS meter and combat log. |
-| **[Marketplace](Marketplace)** | Browse official Event Profiles and community-publishable Combat Profiles. |
-| **[Mobile App](Mobile-App)** | A phone-friendly companion site for checking in on and remote-controlling your characters. |
+| [Getting started](Getting-Started) | Install, sign in, check your PC and start your first game. |
+| [Plans and accounts](Plans-and-Accounts) | Plans, how many characters and PCs each covers, the Store, your account. |
+| [The launcher](The-Launcher) | Play, Your games, Clients, updates, Account, Settings. |
+| [The in-game window](The-In-Game-Window) | What the Buddypal window inside the game shows and changes. |
+| [Standard combat](Standard-Combat) | The Standard pages and how to send them to a character. |
+| [Camp and targeting](Camp-and-Targeting) | How Buddypal chooses mobs, pulls them and keeps a camp. |
+| [Loot and Records of Eminence](Loot-and-Records-of-Eminence) | Treasure pool rules and RoE objectives (in testing). |
+| [Parse](Parse) | Your fights in numbers (in testing). |
+| [Crafting](Crafting) and [Fishing](Fishing) | Recipes, queues and fishing runs (in testing). |
+| [Bots](Bots) | Bots that play a whole activity for you (in testing). |
+| [Coming soon](Coming-Soon) | Everything built and being tested now. |
+| [FAQ](FAQ) | Safety, "use at your own risk" features, support and the Discord. |
 
-Beyond these, the app also includes an interactive Map, Menu Manager, Gearswap Editor, Bazaar tools, a Packet Viewer, a Records Manager, and Treasure Pool tracking — all reachable from the nav menu once you're in the app. See [Getting-Started](Getting-Started) for the full tour.
+## Need help?
 
-## Something not working?
+- In the launcher, press **Report a problem** (in the title bar of every page). See [FAQ](FAQ#reporting-a-problem).
+- Join the Buddypal Discord: https://discord.gg/ZeYhYQkeFn
 
-Check **[Troubleshooting and FAQ](Troubleshooting-and-FAQ)** — it covers the most common install and connection snags, plus general questions about subscriptions, pricing, and safety.
+## In memory
 
-## What's changed recently?
-
-See **[Updates](Updates)** for the full version-by-version history, from the very first release onward.
-
-## In Memory
-
-The term "BP" comes from Kanobrown (Lakshmi), who used it to refer to his friends. He passed away on September 3rd, 2021 — this project carries his name in memory of him.
+The name "BP" comes from Kanobrown (Lakshmi), who used it for his friends. He passed away on September 3rd, 2021. Buddypal carries his name in memory of him.

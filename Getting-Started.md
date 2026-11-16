@@ -1,130 +1,81 @@
-# Getting Started
+# Getting started
 
-You've installed Buddypal (see [Installation](Installation) if you haven't yet). This page walks you through logging in, connecting your first character, and getting oriented in the main window.
+From nothing to your first game started with Buddypal, in about ten minutes (plus a background job that builds the zone maps).
 
-Buddypal is an unofficial, third-party tool for Final Fantasy XI. Using any third-party tool carries some risk under the game's terms of service — keep that in mind as you use it.
+## What you need
 
-## First Launch and Login
+- A Windows PC with **Final Fantasy XI installed through PlayOnline**.
+- An internet connection. The launcher checks your account each time you start a game.
+- Microsoft Edge WebView2, which Windows 10 and 11 usually have already. **Check this PC** tells you if it is missing.
+- A Buddypal account with a plan (or access given to you by the team). See [Plans and accounts](Plans-and-Accounts).
 
-When you open Buddypal for the first time, you'll see a "Sign in to continue" panel with a single **Login with Discord** button. Click it, authorize in your browser, and the app will pull your Discord account and check your subscription tier.
+You do **not** need to run anything as administrator, and Buddypal never asks for your Square Enix or PlayOnline password.
 
-If your account doesn't have at least a Tier 1 subscription, you'll land on a subscription gate screen instead of the main app. It shows your Discord avatar, your current tier ("No subscription"), and a **Set up subscription on Discord** button that opens the subscribe link. Once you've subscribed, come back and click **I've subscribed — re-check** to pull your updated role without having to log out and back in. (See [Tiers and Subscriptions](#tiers-and-subscriptions) below for what each tier actually gets you.)
+## 1. Install the launcher
 
-## Installing the In-Game Addon
+1. Open the [Releases page](https://github.com/eLiidyr/buddypal/releases) and download the installer from the newest release.
+2. Run it. It installs for your Windows user only, so Windows does not ask for an administrator.
+3. **Keep the folder the installer suggests.** Your games only connect to a launcher installed there; if you move it, **Check this PC** will tell you to run the installer again.
 
-Buddypal talks to FFXI through a Windower addon, and the desktop app installs it for you — no manual file copying required.
+After this first install you never download anything by hand: the launcher updates itself and the in-game part. See [Updates](The-Launcher#updates).
 
-Open **Settings → Preferences**, then find the **Install / Update Addon** section on the main Commonly Used page. Click **Install Addon** (it becomes **Update Addon** afterward) and the app will download the addon files and place them in your Windower `addons` folder automatically. Windower is normally auto-detected once a character connects; if detection fails, you can set the path manually in the same settings page.
+## 2. Create an account and sign in
 
-If a character is already connected with the addon loaded, Windows won't let the installer overwrite files that are still in memory. In that case you'll see a message asking you to run `//lua unload bpx` in-game first (there's an **Unload All** button in that same section that sends the command to every connected character for you), then click **Re-check**.
+![Signing in](images/sign-in.png)
 
-Once the install finishes, the app tells you exactly what to do next: type `//lua load bpx` in your FFXI chat window.
+1. Start **Buddypal Launcher** from the Start menu.
+2. New here? Press **Create account**, then enter your email, a display name and a password (at least 10 characters). If the team gave you an **Invite code**, enter it too.
+3. Already have an account? Enter your email and password and press **Sign in**.
 
-## Connecting Your First Character
+Forgot your password? Press **Forgot your password?** on the sign-in screen. If support gave you a reset code, choose **I have a code**.
 
-With the desktop app running and the addon installed, log into FFXI and load the addon:
+We recommend turning on an authenticator app for your account (**Account**, **Security**). After that, signing in asks for the **Authenticator code** as well.
 
-```
-//lua load bpx
-```
+## 3. Choose a plan
 
-You'll know it worked when you see a colored chat line like:
+The **Play** page shows where you stand, with one main button. Without a plan it says **Choose a plan**: pick one in the **Store** (the checkout opens in your browser). When the launcher sees your plan, Play moves on by itself. See [Plans and accounts](Plans-and-Accounts).
 
-```
-★[BPX] Core loaded v<version> (<channel>)
-```
+## 4. Check this PC
 
-That line confirms the addon downloaded and started its core logic successfully. A couple of things to double-check if you don't see it:
+At the foot of **Play**, press **Check this PC**. It looks at everything that decides whether a launch works and says what to do about anything that is wrong. The common ones:
 
-- **Make sure Buddypal (the desktop app) is already open before you load the addon.** If it isn't, the addon will wait about 30 seconds and then print a chat line letting you know it isn't connected to the desktop app yet, with instructions to start Buddypal and run `//lua reload bpx` — just do that and you're set.
-- Any startup problems show up as chat lines starting with `[BPX] WARNING:` — if you see one, check [Troubleshooting and FAQ](Troubleshooting-and-FAQ).
+- **FFXI can't be written by this Windows user.** This happens when the game is installed under `Program Files`. Press **Fix access** once: Windows asks for an administrator one time and gives your Windows user permission to the FFXI and PlayOnline folders. You never need to do it again.
+- **WebView2 is missing.** Install it from Microsoft and start the launcher again.
+- **Low disk space** or **your FFXI version** being newer than Buddypal knows (after a game update, wait for a Buddypal update before playing with it).
 
-As soon as the addon connects, a character card appears automatically on the Home screen of the desktop app — there's no "add character" step. Load the addon on additional game windows to multibox; each one gets its own card. Closing the game or unloading the addon dims the card rather than removing it outright.
+## 5. Build the zone maps
 
-## A Tour of the Main Window
+Buddypal walks your character with real pathfinding. It needs a map of each zone, which it builds **from your own game files** on your PC.
 
-### Nav Menu
+At the foot of **Play**, open **Meshes** and press **Bake my characters' zones** (fastest) or **Bake missing and stale** (every zone). It runs in the background with a progress bar, and you can keep using the launcher and the game. Every zone takes several minutes on a fast PC and longer on a slower one. After a game update, come back and bake again: the page marks the zones that need it.
 
-Across the top of the window is the navigation bar:
+## 6. Make a launch profile and press Play
 
-- **Tasks** — opens the Task Manager directly
-- **Reactions** — opens [Reactions](Global-Reactions) directly, for standing per-character automation rules
-- **Parser** — opens the combat Parser directly
-- **Managers** (dropdown) — Event Manager, Combat Manager, Menu Manager, Gearswap Manager, Schedule Manager, Records Manager, Fishing Manager, Craft Manager, Active Settings
-- **Map** — the interactive map
-- **Inventory** — your connected characters' bags
-- **Treasure** — Treasure Pool tracking
-- **Records** — the read-only Records of Eminence overview (managing active objectives is done from the Records Manager, above)
-- **Progress** — automatic completion tracking; see [Progress Tracking](Progress-Tracking)
-- **Bazaar** — bazaar/vendor tools
-- **Packets** — the packet viewer
-- **Marketplace** (dropdown) — Event Profiles, Combat Profiles
-- **Settings** (dropdown) — Preferences
+A **launch profile** says how a game window opens. Make one per character you want to start.
 
-Camp and Target setup aren't separate tools anymore — you author them directly inside an Event Profile (its own Camp and Targets tabs in the [Event Builder](Event-Builder)), and the **Active Settings** panel under Managers lets you view/live-edit whatever's currently running on a connected character without touching the saved profile.
+1. On **Play**, under **Your games**, press **Create a profile** (or open **Launch profiles** at the foot of the page).
+2. Give it a name. You can set where the PlayOnline viewer opens and how big it is, and choose:
+   - **POL movie**: skip PlayOnline's opening movie.
+   - **Skip POL's menu (straight to FFXI after you log in)**.
+3. Save, then press **Play** on its row.
 
-Your Discord avatar, username, and a Logout button sit on the right-hand side of the title bar.
+PlayOnline opens. **Type your own PlayOnline password** as you always do, then choose your character in the game's own character select. Buddypal never fills these in for you.
 
-### Character Cards (Home Screen)
+Once your character is in the world, its row under **Your games** shows its name. The game is now connected to the launcher. That's it.
 
-The Home screen is your default landing page and shows a grid of cards, one per connected character:
+To play more characters, press **Play** on another profile. You can run as many games at once as your plan allows; **Play** shows a diamond for each one.
 
-- A **⋮** menu in the corner for **Unload Character** / **Unload All**
-- Name, current **job/sub-job**, and **zone**
-- Live **HP, MP, and TP bars** — the HP bar shifts from green to yellow to red as it drops, and the TP bar glows at each 1000-point threshold, with a shimmer effect at 3000 TP
-- A small spinner if that character's combat automation is currently active
-- A **pet row** (HP, and for your own pet, MP/TP too) if the character has an active pet — Beastmaster, Dragoon wyvern, Summoner avatar, or Puppetmaster automaton
+## 7. Look around in game
 
-If no characters are connected yet, the Home screen simply reads: *"No characters connected — start a game instance with bpx loaded to see characters here."*
+Press **Win+F12** in game to open the [Buddypal window](The-In-Game-Window). Press it again, or the close button, to hide it.
 
-### Status Bar
+## Before a game update
 
-The thin bar at the very bottom of the window always shows:
+If PlayOnline or FFXI is about to update, the launcher can warn you before you start several games into it. Use **Check for POL/FFXI updates** in **Launch profiles**, or answer the question the launcher asks when you press Play with an update on the way.
 
-- A connection dot and **"X / Y connected"** (X = characters currently connected, Y = total characters the app knows about), or **"No DLL connections"** if nothing's connected yet
-- Your Buddypal app version, and — once a character has connected at least once — the core bundle version it downloaded
-- When relevant: the local WebSocket port the addon connects on, an **↑ Update available** pill if a newer app version has been released (click it to open the release page for the new version), and a **🎁 Free Access Campaign Active** badge (see below)
+## Next steps
 
-## Feature Areas
-
-Buddypal is organized into a handful of major tools, each with its own wiki page:
-
-**[Combat Builder](Combat-Builder)** — build and assign automated combat behavior for your characters.
-
-**[Event Builder](Event-Builder)** — create custom automated event sequences for your character to carry out on its own.
-
-**[Reactions](Global-Reactions)** — standing per-character rules that run independent of any loaded profile, often used to auto-load one.
-
-**[Craft Manager](Craft-Manager)** — a recipe browser checked against your inventory, automatic synthesis tracking, and an optional automated crafting queue.
-
-**[Progress Tracking](Progress-Tracking)** — automatic completion tracking across Records of Eminence and a long list of other categories, plus sharing.
-
-**[Task Manager & Automations](Task-Manager-Automations)** — track and manage tasks and automations running across your connected characters.
-
-**[Inventory and Bag Profiles](Inventory-and-Bag-Profiles)** — view your connected characters' inventories in one place and manage bag/gear profiles.
-
-**[Combat Parser](Combat-Parser)** — a live combat log parser for tracking damage, healing, and other combat statistics as you play.
-
-**[Marketplace](Marketplace)** — browse ready-made Event Profiles published by the Buddypal team, and Combat Profiles from both the team and other subscribers.
-
-**[Mobile App](Mobile-App)** — a phone-friendly companion site for checking in on and remote-controlling your characters.
-
-Beyond those, the app also includes an interactive Map, Menu Manager, Gearswap Editor, Bazaar tools, a Packet Viewer, a Records Manager, and Treasure Pool tracking — all reachable from the nav menu above. These don't have dedicated wiki pages yet, but they follow the same character-card-driven workflow as everything else: connect a character, then pick it from the relevant dropdown in that tool.
-
-## Tiers and Subscriptions
-
-Buddypal's features are gated by subscription tier:
-
-| Tier | What you get |
-|---|---|
-| No subscription | Can log in, but stops at the subscription gate — no app access |
-| **Tier 1** | Full app access — every feature described above **except** saving/building your own profiles |
-| **Tier 2** | Everything in Tier 1, **plus** the profile builder (create and save your own custom profiles) |
-
-You can check your current tier, and see exactly what it unlocks, under **Settings → Preferences → Account** — it shows your tier badge alongside a checklist of what's included. The same page has a **Manage subscription** button that opens the Discord subscribe/manage link.
-
-**Free Access Campaign:** from time to time, the operators run a free-access promotion where anyone without a subscription is automatically granted Tier 2-level access — the full tool plus the profile builder — no purchase needed. While one is active, you'll see a gold **🎁 Free Access Campaign Active** badge in the status bar. It doesn't change anything for players who already have Tier 1 or Tier 2 — you're covered either way — it only lifts the gate for players who'd otherwise be stuck at "no subscription."
-
-## What's Next
-
-Pick a feature area above and start exploring, or head to [Troubleshooting and FAQ](Troubleshooting-and-FAQ) if something isn't behaving as expected.
+- [The launcher](The-Launcher): everything on Play and the other pages.
+- [Standard combat](Standard-Combat): set up how your character fights.
+- [Camp and targeting](Camp-and-Targeting): where it fights, and what.
+- Stuck? See the [FAQ](FAQ) or press **Report a problem** in the launcher.

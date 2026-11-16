@@ -1,24 +1,24 @@
 **[Home](Home)**
 
----
+**Start here**
+- [Getting started](Getting-Started)
+- [Plans and accounts](Plans-and-Accounts)
 
-**Start Here**
-- [Installation](Installation)
-- [Getting Started](Getting-Started)
+**Using Buddypal**
+- [The launcher](The-Launcher)
+- [The in-game window](The-In-Game-Window)
+- [Standard combat](Standard-Combat)
+- [Camp and targeting](Camp-and-Targeting)
 
-**Features**
-- [Combat Builder](Combat-Builder)
-- [Event Builder](Event-Builder)
-- [Reactions](Global-Reactions)
-- [Craft Manager](Craft-Manager)
-- [Progress Tracking](Progress-Tracking)
-- [Inventory & Bag Profiles](Inventory-and-Bag-Profiles)
-- [Task Manager Automations](Task-Manager-Automations)
-- [Fishing Manager](Fishing-Manager)
-- [Combat Parser](Combat-Parser)
-- [Marketplace](Marketplace)
-- [Mobile App](Mobile-App)
+**In testing**
+- [Coming soon](Coming-Soon)
+- [Loot and RoE](Loot-and-Records-of-Eminence)
+- [Parse](Parse)
+- [Crafting](Crafting)
+- [Fishing](Fishing)
+- [Bots](Bots)
 
 **Help**
-- [Troubleshooting & FAQ](Troubleshooting-and-FAQ)
-- [Update History](Updates)
+- [FAQ](FAQ)
+- [Reporting a problem](FAQ#reporting-a-problem)
+- [Discord](https://discord.gg/ZeYhYQkeFn)

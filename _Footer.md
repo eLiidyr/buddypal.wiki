@@ -1,0 +1,1 @@
+Buddypal is unofficial third-party software, not affiliated with or endorsed by Square Enix. FINAL FANTASY XI is a trademark of Square Enix. · [Download](https://github.com/eLiidyr/buddypal/releases) · [Discord](https://discord.gg/ZeYhYQkeFn) · [FAQ](FAQ)

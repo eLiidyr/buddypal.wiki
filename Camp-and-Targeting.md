@@ -56,5 +56,7 @@ These are built and being tested in game; see [Coming soon](Coming-Soon):
 - **From your level** and **To your level** on a Mobs entry, so a hunt list moves on to stronger mobs as you level.
 - **Safe spot is for: Resting there, then back to the centre**: rest at the safe spot, then walk back.
 - **Trusts before the walk back**: call Trusts one by one before walking back to camp.
+- **Levels on each camp**: every camp in the list has a 1 to 99 levels slider, and your character moves to a camp only while its main job's level is inside that range. With both thumbs at the ends, a camp is for any level.
+- **Roofs off** on the map: cuts away what is above the point the view turns around, so you can see inside buildings (double-click a floor to centre on it).
 - **Riding**: mounting your own mount, or renting a chocobo, on a long outdoor walk.
 - **Elevators** between the floors of a zone.

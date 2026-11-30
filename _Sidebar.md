@@ -17,6 +17,8 @@
 - [Crafting](Crafting)
 - [Fishing](Fishing)
 - [Bots](Bots)
+- [Gear](Gear)
+- [Multiboxing](Multiboxing)
 
 **Help**
 - [FAQ](FAQ)

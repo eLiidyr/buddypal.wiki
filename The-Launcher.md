@@ -5,7 +5,7 @@ The launcher is where you sign in, start your games and set up what your charact
 | Place | What is there |
 |---|---|
 | **Play** | Start and close your games, and see each one. The **Parse** tab is here too (in testing). |
-| **Bots** | Your bots, and the **Craft** and **Fishing** tabs (all in testing). |
+| **Bots** | Your bots, and the **Craft**, **Fishing** and **Tasks** tabs (all in testing). |
 | **Store** | Plans, bots and add-ons. |
 | **Settings** | The editors: **Standard** and the others that come with new features. |
 | **Account** | Profile, Security, Devices, Billing, What you can use, About. |
@@ -28,8 +28,13 @@ Below the top, **Your games** has a row for each launch profile:
 - **Close game** ends that game at once, like typing /terminate in game.
 - A game Buddypal didn't start from one of your profiles here is listed below them.
 - A diamond for each game your plan lets you run at once.
+- **Profiles** opens your launch profiles.
+
+If you start several games close together, they start one after another, a few seconds apart, so no two PlayOnline windows open at the same moment. A game waiting its turn says so on its row.
 
 If PlayOnline starts but never shows its window, the row says so within about a minute instead of waiting, and offers to end it. (In testing.)
+
+Also in testing here: **Screen layout**, which lays your screen out as slots and starts a game in each, and **Lead** and **Mimic** on each game's row. See [Multiboxing](Multiboxing).
 
 ### The foot of Play
 
@@ -37,6 +42,7 @@ At the bottom of Play you find:
 
 - **Launch profiles**: make and change the profiles your games start from (see [Getting started](Getting-Started#6-make-a-launch-profile-and-press-play)), and **Check for POL/FFXI updates**.
 - **Connected games**: a card for each game connected to the launcher (see [Clients](#connected-games-clients)).
+- **Updates**: the Buddypal release you have and when it was installed (see [Updates](#updates)).
 - **Check this PC**: the checks that decide whether a launch works, with fixes.
 - **Meshes**: build the zone maps Buddypal walks on, from your own game files.
 - **What you can use**: what your account can do, and why.
@@ -75,9 +81,19 @@ Buddypal walks with real pathfinding, so it needs a map of each zone. **Meshes**
 
 ## Updates
 
-The launcher checks for a new Buddypal release when it starts, after you sign in, every 30 minutes and whenever you ask. It downloads the update, checks it, and installs it; the in-game part updates the next time you start a game. It never restarts under a running game without asking first. If a new version ever fails to start, the launcher goes back to the one before by itself.
+The launcher checks for a new Buddypal release when it starts, after you sign in, every 30 minutes and whenever you ask. It downloads the update, checks it, and installs it; the in-game part updates the next time you start a game. It never restarts under a running game without asking first.
 
-The **Updates** page, which lists releases and when each was installed, is in testing.
+When a new launcher is ready, Play says **An update is ready** with **Update and restart**, and a banner says **A new version of Buddypal is ready.** The launcher restarts once to install it, and your settings stay. If games are running, it asks first: **Restart anyway** or **Later**.
+
+The **Updates** page (at the foot of Play) shows:
+
+- **Current**: the release you have and when it was installed.
+- **Check now**: look for a new release at once.
+- **Restart to update**, when a new launcher is waiting.
+- What the last check or install did, and when.
+- **Failed here**: any release that could not be installed on this PC, and why. Quote it when you report a problem.
+
+Going back to the previous version by itself, if a new one ever fails to start, is still in testing.
 
 ## Settings
 
@@ -98,7 +114,13 @@ The tabs:
 |---|---|
 | **Standard** | Available. See [Standard combat](Standard-Combat). |
 | **Records** (Records of Eminence) | In testing. See [Loot and Records of Eminence](Loot-and-Records-of-Eminence). |
-| **Advanced**, **Reactions**, **Gear**, **Skillchains**, **Shortcuts**, **Engine** | In testing. See [Coming soon](Coming-Soon). |
+| **Gear** | In testing. See [Gear](Gear). |
+| **Keybinds** | In testing. See [Multiboxing](Multiboxing#keybinds). |
+| **Advanced**, **Reactions**, **Skillchains**, **Shortcuts**, **Engine** | In testing. See [Coming soon](Coming-Soon). |
+
+## Shops (in testing)
+
+Every NPC shop you open in a game started from Buddypal is remembered on your PC: what it sells and for how much, and what it offered for your items. The **Shops** view searches them by item or by vendor and marks the cheapest seller. Nothing leaves your PC.
 
 ## Account
 

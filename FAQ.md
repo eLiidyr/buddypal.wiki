@@ -14,6 +14,10 @@ Some features bend a rule of the game, or tell the server something that is not 
 | **Cast Anchor** | Walking does not interrupt your spells: the server is told you stood still while you moved. |
 | **Open every map** | Every map opens in the game, whether your character owns it or not: the game is shown map key items your character never earned. |
 | **Fast cutscenes** | The game's own code is changed so scenes play faster than it allows. |
+| **No collision with other actors** | You pass through other characters, NPCs and mobs instead of sticking to them: the game's own contact check is changed to answer that nothing is touched. |
+| **No action lock** | An ability, spell or weapon skill goes as soon as the server allows it, without the client's own lock: the client's lock is changed to do nothing. |
+| **Selling away from a shop** (Sell Anywhere, on the Tasks tab) | Items are sold without standing at a shop NPC: the game sells only at a shop, and the server is asked anyway. |
+| **Every guild item regardless of rank** | A guild shop's list shows every item as buyable, not only the ones your guild rank or job level allows. Only the list changes: the server still decides whether such a purchase goes through. |
 
 If you keep one of these on, Buddypal reminds you in the chat log once when you log in, with how to turn it off.
 
@@ -24,13 +28,14 @@ Never. You type your PlayOnline password into PlayOnline yourself, every time, a
 Buddypal never stores or sends your chat. Features that react to a chat line only learn that a line matched the words you picked, never who said it or what. Problem reports drop anything that looks like chat before you even see them.
 
 **Does Buddypal press keys or send menu choices for me?**
-Where Buddypal works a game window for you (a Home Point, a shop, Records of Eminence), it works the game's own windows the way you would, and the game sends its own requests. Pressing a key yourself stops it at once and leaves the window to you.
+Where Buddypal works a game window for you (a Home Point, a shop, Records of Eminence), it works the game's own windows the way you would, and the game sends its own requests. Pressing a key yourself stops it at once and leaves the window to you. The one exception is **Sell Anywhere** (in testing, use at your own risk), which asks the server to buy your items with no shop open.
 
 **What does Buddypal send about me?**
 - Your account details, and the games you start (so your plan's limits can be checked).
 - A one-way fingerprint of your PC, to count your PCs. The identifiers it is made from never leave your PC.
 - When an install or update fails, a short code and the version numbers, never the error's text. They show on **Account**, **Profile** before they go, and you can turn them off.
 - Problem reports, only when you press **Send** (below).
+- With bots (in testing): when a bot asks you to answer an NPC's question for it, which answer you picked, by its place in the list. Never the NPC's words or your chat.
 
 ## Reporting a problem
 

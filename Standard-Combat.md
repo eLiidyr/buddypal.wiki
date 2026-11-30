@@ -49,9 +49,9 @@ Push a setup first, then press **Turn on** in the strip under the bar to start S
 | **Nukes** and **Enfeebles** | Offensive magic and enfeebling spells on your target, including magic bursts. | In testing |
 | **Songs** | Bard songs on you and your party. | In testing |
 | **Items** | Use items when you need them. | In testing |
-| **Trusts** | Summon the Trusts you list when you are not fighting, and again when one falls or leaves. | In testing |
+| **Trusts** | Summon the Trusts you list when you are not fighting, and again when one falls or leaves. **Refresh when low** calls a Trust back at full health after a fight. | In testing |
 | **Skillchain plan** | Weapon skills in order to make a skillchain with your party. | In testing |
-| **Automaton** | Puppetmaster's automaton: maneuvers, Repair, and more. | In testing |
+| **Automaton** | Puppetmaster's automaton: maneuvers, Repair, automaton sets, and more. | In testing |
 | **Loot** | Lot and pass items in the treasure pool. See [Loot and Records of Eminence](Loot-and-Records-of-Eminence). | In testing |
 | **Rolls**, **Geomancy**, **Beastmaster**, **EXP items**, **Caskets** | Job pages and extras. See [Coming soon](Coming-Soon). | In testing |
 

@@ -28,6 +28,7 @@ Buddypal is new, and every feature has to pass a real in-game test before it is 
 - **Less PlayOnline.** The opening movie and the menus after you log in are skipped, so the game starts sooner. You still type your own PlayOnline password: Buddypal never asks for it.
 - **A warning before a patch.** The launcher can tell you when PlayOnline or FFXI is about to update, before you start several games into it.
 - **Check this PC.** One page checks what decides whether a launch works and offers fixes.
+- **Always up to date.** The launcher updates itself and the in-game part, and its **Updates** page shows the release you have and when it was installed. See [Updates](The-Launcher#updates).
 - **Standard combat.** A form of pages (targeting, camp, abilities, weapon skills, food, resting and more) that your character follows while it fights. See [Standard combat](Standard-Combat).
 - **Camps on a real map.** Place your camp, its leash and a safe spot on a 3D map of the zone, and link camps so your character moves on to the next one. See [Camp and targeting](Camp-and-Targeting).
 - **Real walking.** Your character walks with proper pathfinding over maps built from your own game files: around walls, through doors and across zone lines.
@@ -37,7 +38,7 @@ Buddypal is new, and every feature has to pass a real in-game test before it is 
 
 ### On the way
 
-Loot and Records of Eminence, the Parse tab, crafting, fishing, bots, Corsair rolls, Geomancy, Beastmaster, Puppetmaster automaton sets, EXP items, Treasure Caskets, Reactions, Follow me and more are built and in testing. See [Coming soon](Coming-Soon).
+Gear swapping with an optimizer, multiboxing (Follow me, Mimic, keybinds for all your games and screen layouts), many more bots (missions, job unlocks, Limit Breaks and more), Loot and Records of Eminence, the Parse tab, crafting, fishing, the Tasks tab, warp words you type in game, Corsair rolls, Geomancy, Beastmaster, Puppetmaster automaton sets, EXP items, Treasure Caskets, Reactions and more are built and in testing. See [Coming soon](Coming-Soon).
 
 ## Quick links
 
@@ -45,13 +46,15 @@ Loot and Records of Eminence, the Parse tab, crafting, fishing, bots, Corsair ro
 |---|---|
 | [Getting started](Getting-Started) | Install, sign in, check your PC and start your first game. |
 | [Plans and accounts](Plans-and-Accounts) | Plans, how many characters and PCs each covers, the Store, your account. |
-| [The launcher](The-Launcher) | Play, Your games, Clients, updates, Account, Settings. |
+| [The launcher](The-Launcher) | Play, Your games, Clients, Updates, Account, Settings. |
 | [The in-game window](The-In-Game-Window) | What the Buddypal window inside the game shows and changes. |
 | [Standard combat](Standard-Combat) | The Standard pages and how to send them to a character. |
 | [Camp and targeting](Camp-and-Targeting) | How Buddypal chooses mobs, pulls them and keeps a camp. |
 | [Loot and Records of Eminence](Loot-and-Records-of-Eminence) | Treasure pool rules and RoE objectives (in testing). |
 | [Parse](Parse) | Your fights in numbers (in testing). |
 | [Crafting](Crafting) and [Fishing](Fishing) | Recipes, queues and fishing runs (in testing). |
+| [Gear](Gear) | Gear sets that change by themselves, imports and the optimizer (in testing). |
+| [Multiboxing](Multiboxing) | Follow me, Mimic, keybinds for all your games and screen layouts (in testing). |
 | [Bots](Bots) | Bots that play a whole activity for you (in testing). |
 | [Coming soon](Coming-Soon) | Everything built and being tested now. |
 | [FAQ](FAQ) | Safety, "use at your own risk" features, support and the Discord. |

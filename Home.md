@@ -9,9 +9,9 @@ You set things up in the launcher with forms and maps, never with scripts or typ
 
 > Buddypal is unofficial third-party software. It is not affiliated with or endorsed by Square Enix. Using any third-party tool with FFXI carries some risk under the game's terms of service. See the [FAQ](FAQ) before you start.
 
-[![Watch the Buddypal promo (1:44)](images/promo.jpg)](https://github.com/eLiidyr/buddypal/releases/tag/promo-2026-11-29)
+https://github.com/user-attachments/assets/af590df1-ca58-4c4b-b3fb-536010d3b57d
 
-**[Watch the promo video](https://github.com/eLiidyr/buddypal/releases/tag/promo-2026-11-29)** (1:44). The launcher screens in it are mock-ups of the current launcher, and some of what it shows (gear swapping, Puppetmaster sets, Follow me and Mimic) is still in testing: see [Coming soon](Coming-Soon). Music: Suspense Rises by Soundridemusic (https://youtu.be/ctSjHpgu6j8).
+**The promo video** (1:44). The launcher screens in it are mock-ups of the current launcher, and some of what it shows (gear swapping, Puppetmaster sets, Follow me and Mimic) is still in testing: see [Coming soon](Coming-Soon). Music: Suspense Rises by Soundridemusic (https://youtu.be/ctSjHpgu6j8).
 
 ![The launcher's Play page](images/home.png)
 

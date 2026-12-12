@@ -1,6 +1,6 @@
-# Coming soon
+# More features
 
-Everything on this page is **built or decided, and not yet switched on for members**. Each feature has to pass a real in-game test before it is. Testers are trying these now, so what you read here may still change.
+Everything on this page is built and still being proven in game. During the open beta the team switches features on for everyone as they are ready, and the launcher marks them **Beta**. What you read here may still change.
 
 Features marked **Use at your own risk** bend a rule of the game. Each is off until you turn it on, and the launcher marks it where you do. An account found using one may be suspended or banned.
 
@@ -130,4 +130,3 @@ What a task buys stays in your bags, or is sold at a shop with **Sell now**. **S
 - [Parse](Parse)
 - [Crafting](Crafting)
 - [Fishing](Fishing)
-- [Bots](Bots) (**Use at your own risk**)

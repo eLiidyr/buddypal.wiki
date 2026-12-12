@@ -25,8 +25,8 @@ The game window's title also shows your character's name, handy when you run sev
 
 The version of the in-game part, to quote when you ask for help.
 
-## In testing
+## Beta
 
 - **Character**: your jobs, zone, HP, MP and TP, the buffs on you, how full each of your bags is, and what you are wearing with icons and augments.
 - **Gear**: on the **Character** page, the buttons that turn gear swapping on or to watch only, and switch your weapon, idle and engaged sets. See [Gear](Gear#in-game).
-- **Overlays**: small panels drawn over the game (the distance to your target, your equipment, your gear sets) that you can drag where you like. See [Coming soon](Coming-Soon).
+- **Overlays**: small panels drawn over the game (the distance to your target, your equipment, your gear sets) that you can drag where you like. See [More features](More-Features).

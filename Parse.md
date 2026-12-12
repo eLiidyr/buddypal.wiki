@@ -1,6 +1,6 @@
 # Parse
 
-> **In testing (coming soon).** The Parse tab is built and being tested in game. It is not switched on for members yet.
+> **Beta.** During the open beta this is open to try once the team switches it on; the launcher then marks it **Beta**. Details may still change. Tell us how it works on the [Discord](https://discord.gg/ZeYhYQkeFn).
 
 ![The Parse tab](images/parse.png)
 

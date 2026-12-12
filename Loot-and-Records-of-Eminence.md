@@ -1,6 +1,6 @@
 # Loot and Records of Eminence
 
-> **In testing (coming soon).** Everything on this page is built and being tested in game. It is not switched on for members yet. This page describes how it will work; details may change before release.
+> **Beta.** During the open beta this is open to try once the team switches it on; the launcher then marks it **Beta**. Details may still change. Tell us how it works on the [Discord](https://discord.gg/ZeYhYQkeFn).
 
 ## Loot
 

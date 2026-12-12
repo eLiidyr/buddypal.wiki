@@ -1,6 +1,6 @@
 # Bots
 
-> **In testing (coming soon).** Bots are built and being tested in game. None is on sale to members yet, and the bots below may change before they are.
+> **Not open to members yet.** Bots are with the team for testing and open later. The bots below may change before they do.
 
 > **Use at your own risk.** A bot plays for you: it walks, fights, talks to NPCs, trades and travels by itself. The game's terms of service forbid automating play, and an account found using a bot may be suspended or banned. A bot only ever runs when you start it.
 

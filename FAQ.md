@@ -6,7 +6,7 @@
 No third-party tool is. Buddypal is unofficial software, not affiliated with or endorsed by Square Enix, and using any third-party tool with FFXI carries some risk under the game's terms of service. Decide for yourself whether you are comfortable with that.
 
 **Which features are marked "use at your own risk"?**
-Some features bend a rule of the game, or tell the server something that is not so. Buddypal marks each of them where you turn it on, and each is off until you do. **An account found using one may be suspended or banned.** Today's list (all still [in testing](Coming-Soon)):
+Some features bend a rule of the game, or tell the server something that is not so. Buddypal marks each of them where you turn it on, and each is off until you do. **An account found using one may be suspended or banned.** Today's list (all in Beta: see [More features](More-Features)):
 
 | Feature | Why it is marked |
 |---|---|
@@ -28,14 +28,14 @@ Never. You type your PlayOnline password into PlayOnline yourself, every time, a
 Buddypal never stores or sends your chat. Features that react to a chat line only learn that a line matched the words you picked, never who said it or what. Problem reports drop anything that looks like chat before you even see them.
 
 **Does Buddypal press keys or send menu choices for me?**
-Where Buddypal works a game window for you (a Home Point, a shop, Records of Eminence), it works the game's own windows the way you would, and the game sends its own requests. Pressing a key yourself stops it at once and leaves the window to you. The one exception is **Sell Anywhere** (in testing, use at your own risk), which asks the server to buy your items with no shop open.
+Where Buddypal works a game window for you (a Home Point, a shop, Records of Eminence), it works the game's own windows the way you would, and the game sends its own requests. Pressing a key yourself stops it at once and leaves the window to you. The one exception is **Sell Anywhere** (Beta, use at your own risk), which asks the server to buy your items with no shop open.
 
 **What does Buddypal send about me?**
 - Your account details, and the games you start (so your plan's limits can be checked).
 - A one-way fingerprint of your PC, to count your PCs. The identifiers it is made from never leave your PC.
 - When an install or update fails, a short code and the version numbers, never the error's text. They show on **Account**, **Profile** before they go, and you can turn them off.
 - Problem reports, only when you press **Send** (below).
-- With bots (in testing): when a bot asks you to answer an NPC's question for it, which answer you picked, by its place in the list. Never the NPC's words or your chat.
+- With bots (Beta): when a bot asks you to answer an NPC's question for it, which answer you picked, by its place in the list. Never the NPC's words or your chat.
 
 ## Reporting a problem
 
@@ -88,4 +88,4 @@ Yes. Games keep running, and the launcher takes them back when it opens again. I
 Yes, if your plan covers two PCs. See [Your PCs](Plans-and-Accounts#your-pcs-devices).
 
 **A feature on this wiki isn't in my launcher.**
-It is probably still [in testing](Coming-Soon). Features appear for members once they have passed their in-game test.
+It is probably still being proven: see [More features](More-Features). During the open beta the team switches features on for everyone as they are ready, marked **Beta**.

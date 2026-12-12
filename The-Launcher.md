@@ -4,8 +4,8 @@ The launcher is where you sign in, start your games and set up what your charact
 
 | Place | What is there |
 |---|---|
-| **Play** | Start and close your games, and see each one. The **Parse** tab is here too (in testing). |
-| **Bots** | Your bots, and the **Craft**, **Fishing** and **Tasks** tabs (all in testing). |
+| **Play** | Start and close your games, and see each one. The **Parse** tab is here too (Beta). |
+| **Bots** | Your bots, and the **Craft**, **Fishing** and **Tasks** tabs (Beta). |
 | **Store** | Plans, bots and add-ons. |
 | **Settings** | The editors: **Standard** and the others that come with new features. |
 | **Account** | Profile, Security, Devices, Billing, What you can use, About. |
@@ -32,9 +32,9 @@ Below the top, **Your games** has a row for each launch profile:
 
 If you start several games close together, they start one after another, a few seconds apart, so no two PlayOnline windows open at the same moment. A game waiting its turn says so on its row.
 
-If PlayOnline starts but never shows its window, the row says so within about a minute instead of waiting, and offers to end it. (In testing.)
+If PlayOnline starts but never shows its window, the row says so within about a minute instead of waiting, and offers to end it. (Beta.)
 
-Also in testing here: **Screen layout**, which lays your screen out as slots and starts a game in each, and **Lead** and **Mimic** on each game's row. See [Multiboxing](Multiboxing).
+Also in Beta here: **Screen layout**, which lays your screen out as slots and starts a game in each, and **Lead** and **Mimic** on each game's row. See [Multiboxing](Multiboxing).
 
 ### The foot of Play
 
@@ -69,7 +69,7 @@ Each card has **Report a problem with this client**, which ticks that game for y
 - WebView2 and free disk space,
 - data left by the older BuddyPal app, which it can move to the Recycle Bin for you.
 
-Two newer rows are in testing: how the launcher runs (as administrator, and whether Windows asks for permission on this PC) and whether DirectPlay, which the game needs, is on.
+Two newer rows are in Beta: how the launcher runs (as administrator, and whether Windows asks for permission on this PC) and whether DirectPlay, which the game needs, is on.
 
 ## Meshes
 
@@ -93,7 +93,7 @@ The **Updates** page (at the foot of Play) shows:
 - What the last check or install did, and when.
 - **Failed here**: any release that could not be installed on this PC, and why. Quote it when you report a problem.
 
-Going back to the previous version by itself, if a new one ever fails to start, is still in testing.
+Going back to the previous version by itself, if a new one ever fails to start, is still in Beta.
 
 ## Settings
 
@@ -113,12 +113,12 @@ The tabs:
 | Tab | Status |
 |---|---|
 | **Standard** | Available. See [Standard combat](Standard-Combat). |
-| **Records** (Records of Eminence) | In testing. See [Loot and Records of Eminence](Loot-and-Records-of-Eminence). |
-| **Gear** | In testing. See [Gear](Gear). |
-| **Keybinds** | In testing. See [Multiboxing](Multiboxing#keybinds). |
-| **Advanced**, **Reactions**, **Skillchains**, **Shortcuts**, **Engine** | In testing. See [Coming soon](Coming-Soon). |
+| **Records** (Records of Eminence) | Beta. See [Loot and Records of Eminence](Loot-and-Records-of-Eminence). |
+| **Gear** | Beta. See [Gear](Gear). |
+| **Keybinds** | Beta. See [Multiboxing](Multiboxing#keybinds). |
+| **Reactions**, **Skillchains**, **Shortcuts**, **Engine** | Beta. See [More features](More-Features). |
 
-## Shops (in testing)
+## Shops (Beta)
 
 Every NPC shop you open in a game started from Buddypal is remembered on your PC: what it sells and for how much, and what it offered for your items. The **Shops** view searches them by item or by vendor and marks the cheapest seller. Nothing leaves your PC.
 

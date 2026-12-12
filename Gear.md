@@ -1,6 +1,6 @@
 # Gear
 
-> **In testing (coming soon).** Gear swapping and the Gear tab are built and being tested in game. They are not switched on for members yet, and details may change before they are.
+> **Beta.** During the open beta this is open to try once the team switches it on; the launcher then marks it **Beta**. Details may still change. Tell us how it works on the [Discord](https://discord.gg/ZeYhYQkeFn).
 
 Buddypal changes your gear for you as you play: one set while idle, another while you fight or rest, and the right gear for each spell, ability, weapon skill or item you use. You build the sets in the launcher from what you own, with forms and pickers. Nothing is typed but a search or a name, and no script is ever written or run.
 
@@ -36,4 +36,4 @@ Already have sets? Press **Import** and choose a **BPSwap**, **GearSwap** or **L
 - The **Gear overlay** shows your weapons, idle, engaged, nuke and mode on one line over the game.
 - Your choices and locks are kept between sessions.
 
-See also the **Equipment viewer** and the **Skillchains** tab on [Coming soon](Coming-Soon#gear-and-the-overlays).
+See also the **Equipment viewer** and the **Skillchains** tab on [More features](More-Features#gear-and-the-overlays).

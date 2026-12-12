@@ -10,13 +10,12 @@
 - [Standard combat](Standard-Combat)
 - [Camp and targeting](Camp-and-Targeting)
 
-**In testing**
-- [Coming soon](Coming-Soon)
+**More features (Beta)**
+- [More features](More-Features)
 - [Loot and RoE](Loot-and-Records-of-Eminence)
 - [Parse](Parse)
 - [Crafting](Crafting)
 - [Fishing](Fishing)
-- [Bots](Bots)
 - [Gear](Gear)
 - [Multiboxing](Multiboxing)
 
@@ -24,3 +23,8 @@
 - [FAQ](FAQ)
 - [Reporting a problem](FAQ#reporting-a-problem)
 - [Discord](https://discord.gg/ZeYhYQkeFn)
+
+**Community**
+- [Free days: trial keys and stream passes](Community-and-Credits#free-days-of-buddypal)
+- [Twitch](https://www.twitch.tv/elidyrrr) · [YouTube](https://www.youtube.com/@eLiidyr)
+- [Credits](Community-and-Credits#credits)

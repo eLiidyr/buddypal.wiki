@@ -9,7 +9,7 @@
 Standard is in beta. Each page below is marked:
 
 - **Proven**: it has run in game and passed. So far these were proven on Warrior: choosing and engaging mobs, the camp, job abilities, weapon skills, food, resting and facing the target.
-- **In testing**: built, still being tested in game. It may change before it is switched on for everyone. See [Coming soon](Coming-Soon).
+- **Beta**: built, still being proven in game. During the open beta it is open to try once the team switches it on. See [More features](More-Features).
 
 ## Building a Standard setup
 
@@ -41,19 +41,19 @@ Push a setup first, then press **Turn on** in the strip under the bar to start S
 | **Food** | **Eat** when the Food effect is missing and you hold the food. List several and they are eaten in order when the first runs out. | Proven |
 | **Rest** | Rest when it is safe and you need it, then get up and carry on. | Proven |
 | **Combat** | **Face the target** (towards it, away from it for gaze attacks, or never). | Proven |
-| **Combat**, the rest | **Lock on**, **Pause movement while casting**, **Positioning** (stand behind or beside the mob), **Fight back** when something attacks you, **Retry delay** and **Cast buffer**. | In testing |
-| **Follow** | Follow another character while not fighting. | In testing |
-| **Heal**, **Party healing**, **Area heals**, **Raise** | Cure yourself and your party at the HP% you choose, with the cure you choose; area cures for several hurt members; raise the KO'd. | In testing |
-| **Enhancing** (buffs and party buffs) | Keep buffs up on you and your party, with who gets each. | In testing |
-| **Status removal** | Remove poison, paralysis and the like from you and your party. | In testing |
-| **Nukes** and **Enfeebles** | Offensive magic and enfeebling spells on your target, including magic bursts. | In testing |
-| **Songs** | Bard songs on you and your party. | In testing |
-| **Items** | Use items when you need them. | In testing |
-| **Trusts** | Summon the Trusts you list when you are not fighting, and again when one falls or leaves. **Refresh when low** calls a Trust back at full health after a fight. | In testing |
-| **Skillchain plan** | Weapon skills in order to make a skillchain with your party. | In testing |
-| **Automaton** | Puppetmaster's automaton: maneuvers, Repair, automaton sets, and more. | In testing |
-| **Loot** | Lot and pass items in the treasure pool. See [Loot and Records of Eminence](Loot-and-Records-of-Eminence). | In testing |
-| **Rolls**, **Geomancy**, **Beastmaster**, **EXP items**, **Caskets** | Job pages and extras. See [Coming soon](Coming-Soon). | In testing |
+| **Combat**, the rest | **Lock on**, **Pause movement while casting**, **Positioning** (stand behind or beside the mob), **Fight back** when something attacks you, **Retry delay** and **Cast buffer**. | Beta |
+| **Follow** | Follow another character while not fighting. | Beta |
+| **Heal**, **Party healing**, **Area heals**, **Raise** | Cure yourself and your party at the HP% you choose, with the cure you choose; area cures for several hurt members; raise the KO'd. | Beta |
+| **Enhancing** (buffs and party buffs) | Keep buffs up on you and your party, with who gets each. | Beta |
+| **Status removal** | Remove poison, paralysis and the like from you and your party. | Beta |
+| **Nukes** and **Enfeebles** | Offensive magic and enfeebling spells on your target, including magic bursts. | Beta |
+| **Songs** | Bard songs on you and your party. | Beta |
+| **Items** | Use items when you need them. | Beta |
+| **Trusts** | Summon the Trusts you list when you are not fighting, and again when one falls or leaves. **Refresh when low** calls a Trust back at full health after a fight. | Beta |
+| **Skillchain plan** | Weapon skills in order to make a skillchain with your party. | Beta |
+| **Automaton** | Puppetmaster's automaton: maneuvers, Repair, automaton sets, and more. | Beta |
+| **Loot** | Lot and pass items in the treasure pool. See [Loot and Records of Eminence](Loot-and-Records-of-Eminence). | Beta |
+| **Rolls**, **Geomancy**, **Beastmaster**, **EXP items**, **Caskets** | Job pages and extras. See [More features](More-Features). | Beta |
 
 ![The healing pages](images/standard-healing.png)
 

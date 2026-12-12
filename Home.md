@@ -11,16 +11,24 @@ You set things up in the launcher with forms and maps, never with scripts or typ
 
 https://github.com/user-attachments/assets/6a79b6b3-da4e-4f93-89b0-42366e1a751a
 
-**The promo video** (1:44). The launcher screens in it are mock-ups of the current launcher, and some of what it shows (gear swapping, Puppetmaster sets, Follow me and Mimic) is still in testing: see [Coming soon](Coming-Soon). Music: Suspense Rises by Soundridemusic (https://youtu.be/ctSjHpgu6j8).
+**The promo video** (1:44). The launcher screens in it are mock-ups of the current launcher, and some of what it shows (gear swapping, Puppetmaster sets, Follow me and Mimic) is still in Beta: see [More features](More-Features). Music: Suspense Rises by Soundridemusic (https://youtu.be/ctSjHpgu6j8).
 
 ![The launcher's Play page](images/home.png)
+
+## The open beta is on
+
+**Download:** https://api.buddypal.live/download (or the [Releases page](https://github.com/eLiidyr/buddypal/releases)). Then follow [Getting started](Getting-Started).
+
+- Free for everyone during the beta: 4 games at once on 1 PC, no plan and no card.
+- Features still being proven are open to try as the team switches them on, marked **Beta** in the launcher.
+- Watch on Twitch (https://www.twitch.tv/elidyrrr) and YouTube (https://www.youtube.com/@eLiidyr), and win free days of a bigger plan: see [Community and credits](Community-and-Credits).
 
 ## Where Buddypal stands
 
 Buddypal is new, and every feature has to pass a real in-game test before it is switched on for members. This wiki follows the same rule:
 
 - Pages and sections without a notice describe features that **have been proven in game**.
-- Anything marked **In testing** is built but still being tested. It is listed on [Coming soon](Coming-Soon) with what it will do.
+- Anything marked **Beta** is built and still being proven. During the open beta the team switches these on for everyone as they are ready. [More features](More-Features) lists what each one does.
 
 ## Highlights
 
@@ -36,9 +44,9 @@ Buddypal is new, and every feature has to pass a real in-game test before it is 
 
 ![Standard combat in the launcher](images/standard-overview.png)
 
-### On the way
+### More features
 
-Gear swapping with an optimizer, multiboxing (Follow me, Mimic, keybinds for all your games and screen layouts), many more bots (missions, job unlocks, Limit Breaks and more), Loot and Records of Eminence, the Parse tab, crafting, fishing, the Tasks tab, warp words you type in game, Corsair rolls, Geomancy, Beastmaster, Puppetmaster automaton sets, EXP items, Treasure Caskets, Reactions and more are built and in testing. See [Coming soon](Coming-Soon).
+Gear swapping with an optimizer, multiboxing (Follow me, Mimic, keybinds for all your games and screen layouts), Loot and Records of Eminence, the Parse tab, crafting, fishing, the Tasks tab, warp words you type in game, Corsair rolls, Geomancy, Beastmaster, Puppetmaster automaton sets, EXP items, Treasure Caskets, Reactions and more are built and in Beta. See [More features](More-Features).
 
 ## Quick links
 
@@ -50,19 +58,20 @@ Gear swapping with an optimizer, multiboxing (Follow me, Mimic, keybinds for all
 | [The in-game window](The-In-Game-Window) | What the Buddypal window inside the game shows and changes. |
 | [Standard combat](Standard-Combat) | The Standard pages and how to send them to a character. |
 | [Camp and targeting](Camp-and-Targeting) | How Buddypal chooses mobs, pulls them and keeps a camp. |
-| [Loot and Records of Eminence](Loot-and-Records-of-Eminence) | Treasure pool rules and RoE objectives (in testing). |
-| [Parse](Parse) | Your fights in numbers (in testing). |
-| [Crafting](Crafting) and [Fishing](Fishing) | Recipes, queues and fishing runs (in testing). |
-| [Gear](Gear) | Gear sets that change by themselves, imports and the optimizer (in testing). |
-| [Multiboxing](Multiboxing) | Follow me, Mimic, keybinds for all your games and screen layouts (in testing). |
-| [Bots](Bots) | Bots that play a whole activity for you (in testing). |
-| [Coming soon](Coming-Soon) | Everything built and being tested now. |
+| [Loot and Records of Eminence](Loot-and-Records-of-Eminence) | Treasure pool rules and RoE objectives (Beta). |
+| [Parse](Parse) | Your fights in numbers (Beta). |
+| [Crafting](Crafting) and [Fishing](Fishing) | Recipes, queues and fishing runs (Beta). |
+| [Gear](Gear) | Gear sets that change by themselves, imports and the optimizer (Beta). |
+| [Multiboxing](Multiboxing) | Follow me, Mimic, keybinds for all your games and screen layouts (Beta). |
+| [More features](More-Features) | Everything else that is built, in Beta. |
 | [FAQ](FAQ) | Safety, "use at your own risk" features, support and the Discord. |
+| [Community and credits](Community-and-Credits) | Twitch, YouTube, the Discord, free trial keys and stream passes, and the community projects Buddypal thanks. |
 
 ## Need help?
 
 - In the launcher, press **Report a problem** (in the title bar of every page). See [FAQ](FAQ#reporting-a-problem).
 - Join the Buddypal Discord: https://discord.gg/ZeYhYQkeFn
+- Watch live on Twitch: https://www.twitch.tv/elidyrrr, and on YouTube: https://www.youtube.com/@eLiidyr
 
 ## In memory
 

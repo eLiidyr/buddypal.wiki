@@ -49,9 +49,9 @@ Add more camps under **Linked camps**, in the same zone or another one. When not
 
 Buddypal walks with real pathfinding over a map of each zone built from your own game files (see [Meshes](The-Launcher#meshes)). It goes around walls and obstacles, through doors (opening them when it has to) and across zone lines, and it notices when it is stuck and tries another way. If you move by hand, the walk stops at once and leaves you in control.
 
-## In testing
+## Beta
 
-These are built and being tested in game; see [Coming soon](Coming-Soon):
+These are built and being tested in game; see [More features](More-Features):
 
 - **From your level** and **To your level** on a Mobs entry, so a hunt list moves on to stronger mobs as you level.
 - **Safe spot is for: Resting there, then back to the centre**: rest at the safe spot, then walk back.

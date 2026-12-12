@@ -1,6 +1,6 @@
 # Crafting
 
-> **In testing (coming soon).** The Craft tab is built and being tested in game. It is not switched on for members yet, and it will be sold as its own one-time purchase in the Store.
+> **Beta.** During the open beta this is open to try once the team switches it on; the launcher then marks it **Beta**. Details may still change. Tell us how it works on the [Discord](https://discord.gg/ZeYhYQkeFn).
 
 ![The Craft tab](images/craft.png)
 

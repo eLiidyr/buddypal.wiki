@@ -1,6 +1,6 @@
 # Multiboxing
 
-> **In testing (coming soon).** Everything on this page is built and being tested. It is not switched on for members yet, and details may change before it is.
+> **Beta.** During the open beta this is open to try once the team switches it on; the launcher then marks it **Beta**. Details may still change. Tell us how it works on the [Discord](https://discord.gg/ZeYhYQkeFn).
 
 Playing several characters on one PC? These features let one character lead and the others keep up, from the launcher's **Play** page and a few keys. Each game still needs a seat in your plan (see [Plans and accounts](Plans-and-Accounts)).
 

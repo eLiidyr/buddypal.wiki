@@ -1,5 +1,12 @@
 # Plans and accounts
 
+## During the open beta
+
+- **Every account plays for free**, with the Basic plan's room: 4 games at once on 1 PC. You need no plan and no card.
+- **Features still being tested are open to try.** The launcher marks them **Beta**. Tell us how they work on the [Discord](https://discord.gg/ZeYhYQkeFn) or with **Report a problem**.
+- **Purchases are not open yet.** Plans, bots and add-ons go on sale at the full release, so the Store shows no prices for now.
+- **Want more for a while?** Trial keys and stream passes give a bigger plan for some days. See [Community and credits](Community-and-Credits#free-days-of-buddypal).
+
 ## Plans
 
 A plan decides **how many games you can run at once** and **on how many PCs**. Every feature that is available to members comes with every plan: the plans differ only in size.
@@ -24,7 +31,7 @@ Prices are in US dollars at the time of writing; the **Store** in the launcher a
 The **Store** lists everything you can buy, in one place:
 
 - **Plans** (above).
-- **Bots**, each bought once and yours to keep running while you have a plan. Bots are still in testing: see [Bots](Bots).
+- **Bots**, each bought once and yours to keep running while you have a plan. Bots are not open to members yet.
 - **Add-ons**, such as a device reset (below), when they are offered.
 
 ## Your PCs (devices)
@@ -44,7 +51,7 @@ Everything about your account is under **Account** in the launcher's sidebar:
 | **Profile** | Your display name and email, and **My reports** (the problems you reported and where each one stands). |
 | **Security** | Your password and an authenticator app for sign-in codes. |
 | **Devices** | Your registered PCs and where you are signed in. Sign out of a session you don't recognise here. |
-| **Billing** | Your plan and payments. |
+| **Billing** | Your plan and payments, the **Trial key** box and **Link Twitch** for [stream passes](Community-and-Credits#stream-passes). |
 | **What you can use** | What your account can do right now, and why. |
 | **About** | The launcher's version, to quote when you ask for help. |
 

@@ -31,6 +31,13 @@ Lost the whisper? Type `!mykey` in chat and it is sent again. If your Twitch set
 
 Buddypal stands on years of work by the FFXI community. These projects taught us how the game works, or lend Buddypal data under their licences. Thank you to everyone who built and shared them. The licence notices ship with the launcher.
 
+### Special thanks
+
+- **Darkdoom**, for the majority of the help reversing the game.
+- **Aldros**, for help with the in-game menu system and the VFX culling patch.
+
+### Projects
+
 | Project | By | What it gave Buddypal |
 |---|---|---|
 | Windower and Fenestra | the Windower Dev Team | the base the in-game part runs on, and its client resources |

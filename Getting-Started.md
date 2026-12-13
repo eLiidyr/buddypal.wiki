@@ -25,7 +25,7 @@ After this first install you never download anything by hand: the launcher updat
 ![Signing in](images/sign-in.png)
 
 1. Start **Buddypal Launcher** from the Start menu.
-2. New here? Press **Create account**, then enter your email, a display name and a password (at least 10 characters). If you have a **Trial key**, enter it too. A code is mailed to you to confirm your email.
+2. New here? Press **Create account**, then enter your email, a display name and a password (at least 10 characters). If you have a **Buddypal key**, enter it in **Reward key**. A code is mailed to you to confirm your email.
 3. Already have an account? Enter your email and password and press **Sign in**.
 
 Forgot your password? Press **Forgot your password?** on the sign-in screen. If support gave you a reset code, choose **I have a code**.
@@ -34,7 +34,7 @@ We recommend turning on an authenticator app for your account (**Account**, **Se
 
 ## 3. Your access
 
-The **Play** page shows where you stand, with one main button. **During the open beta you need no plan:** every account plays for free with 4 games at once on 1 PC. Want more for a while? Win a trial key or a stream pass: see [Community and credits](Community-and-Credits#free-days-of-buddypal). Plans go on sale at the full release. See [Plans and accounts](Plans-and-Accounts).
+The **Play** page shows where you stand, with one main button. **During the open beta you need no plan:** every account plays for free with 4 games at once on 1 PC. Want more for a while? Start the 7-day free trial on **Play**, or win a Buddypal key on stream: see [Community and credits](Community-and-Credits#free-days-of-buddypal). Plans go on sale at the full release. See [Plans and accounts](Plans-and-Accounts).
 
 ## 4. Check this PC
 

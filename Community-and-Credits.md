@@ -2,29 +2,30 @@
 
 ## Watch, chat and win free days
 
-- **Twitch:** https://www.twitch.tv/elidyrrr. Buddypal is played live here. Viewers can win free days of Buddypal on stream (see [Stream passes](#stream-passes) below).
+- **Twitch:** https://www.twitch.tv/elidyrrr. Buddypal is played live here. Viewers can win Buddypal keys on stream (see [Buddypal keys from the stream](#buddypal-keys-from-the-stream) below).
 - **YouTube:** https://www.youtube.com/@eLiidyr. Videos, guides and stream highlights.
 - **Discord:** https://discord.gg/ZeYhYQkeFn. Questions, the beta, giveaways and announcements.
 
 ### Free days of Buddypal
 
-During the open beta everyone plays for free with the Basic plan's room: 4 games at once on 1 PC. Trial keys and stream passes give a bigger plan for some days, such as more games at once or a second PC. None of them asks for a card.
+During the open beta everyone plays for free with the Basic plan's room: 4 games at once on 1 PC. The free trial and Buddypal keys can add more for some days. None of them asks for a card.
 
 | How | What you get | How to use it |
 |---|---|---|
-| **The free trial** | 15 days of the Basic plan, once per account and per PC. | Starts by itself when an account without a plan plays after the open beta ends. |
-| **Trial keys** | A few days of a plan, given away on stream, on YouTube, on the Discord and at events. | Click the key's link to open the launcher and press **Redeem**. You can also paste the key in **Account**, **Billing**, **Trial key**, or in the **Trial key** field when you create your account. |
-| **Stream passes** | Days of a plan, won while watching on Twitch: Medals, channel points, a raffle, or handed out by the streamer. | See below. |
+| **The free trial** | 7 days, once per account, per email and per PC. Its card in the launcher lists what it includes. | Press **Start free trial** on the **Play** page or in **Account**, **Billing**. Its days start when you press it, and a ring shows the days left. |
+| **Buddypal keys** | 1, 3 or 7 days, won on stream or given out by the streamer. | Paste the key in **Account**, **Billing**, **Rewards** and press **Redeem**, or click the key's link. You can also enter it in the **Reward key** field when you create your account. |
 
-Days add up: a key or a pass adds its days after the ones you already have.
+A key's days start when you redeem it, not when you win it. Redeem it within 30 days of getting it. One key runs at a time: while one runs, another waits (redeem it after the first ends, still within its 30 days). The free trial and a key can run together.
 
-### Stream passes
+### Buddypal keys from the stream
 
-1. In the launcher, open **Account**, **Billing** and press **Link Twitch**. Twitch opens in your browser. Sign in there and approve. Buddypal only learns your Twitch name, never your password or anything else.
-2. Watch the stream and win a pass. You never type a code in chat.
-3. A pass you win goes to your Buddypal account by itself as soon as your Twitch is linked. You can link up to 30 days after winning.
+1. Win a key on Twitch: spend Medals with `!redeem 1d`, `3d` or `7d`, redeem a channel-point reward, or win the free weekly raffle (`!enter`).
+2. **Your key comes by Twitch whisper** from this channel. Nobody posts it in chat.
+3. Install the Buddypal launcher, sign in (or create an account) and redeem it in **Account**, **Billing**, **Rewards** within 30 days.
 
-One Twitch account links to one Buddypal account. A pass from Medals or channel points can be won once a week, and a raffle or giveaway pass once a day.
+Lost the whisper? Type `!mykey` in chat and it is sent again. If your Twitch settings block whispers from strangers, the key can't reach you: allow them, then type `!mykey`. Keys are for Twitch accounts at least 30 days old that have followed the channel for at least 7 days, and you can have one key waiting at a time.
+
+**Buddypal keys only come by whisper from this channel. Buddypal never asks for your password.**
 
 ## Credits
 

@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/6a79b6b3-da4e-4f93-89b0-42366e1a751a
 
 - Free for everyone during the beta: 4 games at once on 1 PC, no plan and no card.
 - Features still being proven are open to try as the team switches them on, marked **Beta** in the launcher.
-- Watch on Twitch (https://www.twitch.tv/elidyrrr) and YouTube (https://www.youtube.com/@eLiidyr), and win free days of a bigger plan: see [Community and credits](Community-and-Credits).
+- Watch on Twitch (https://www.twitch.tv/elidyrrr) and YouTube (https://www.youtube.com/@eLiidyr), and win Buddypal keys: see [Community and credits](Community-and-Credits).
 
 ## Where Buddypal stands
 
@@ -65,7 +65,7 @@ Gear swapping with an optimizer, multiboxing (Follow me, Mimic, keybinds for all
 | [Multiboxing](Multiboxing) | Follow me, Mimic, keybinds for all your games and screen layouts (Beta). |
 | [More features](More-Features) | Everything else that is built, in Beta. |
 | [FAQ](FAQ) | Safety, "use at your own risk" features, support and the Discord. |
-| [Community and credits](Community-and-Credits) | Twitch, YouTube, the Discord, free trial keys and stream passes, and the community projects Buddypal thanks. |
+| [Community and credits](Community-and-Credits) | Twitch, YouTube, the Discord, the free trial and Buddypal keys, and the community projects Buddypal thanks. |
 
 ## Need help?
 

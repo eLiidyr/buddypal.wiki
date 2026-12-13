@@ -25,6 +25,6 @@
 - [Discord](https://discord.gg/ZeYhYQkeFn)
 
 **Community**
-- [Free days: trial keys and stream passes](Community-and-Credits#free-days-of-buddypal)
+- [Free days: the free trial and Buddypal keys](Community-and-Credits#free-days-of-buddypal)
 - [Twitch](https://www.twitch.tv/elidyrrr) · [YouTube](https://www.youtube.com/@eLiidyr)
 - [Credits](Community-and-Credits#credits)
